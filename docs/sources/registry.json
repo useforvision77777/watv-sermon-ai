@@ -1,0 +1,272 @@
+{
+  "registry_version": "1.0.0",
+  "organization_scope": "World Mission Society Church of God (WMSCOG)",
+  "updated_at": "2026-11-29",
+  "policy": {
+    "default_deny": true,
+    "official_affiliation_does_not_grant_content_reuse": true,
+    "public_access_does_not_grant_automation_or_storage_rights": true,
+    "automation_allowed_only_when_policy_and_rights_verified": true,
+    "never_bypass_login_captcha_rate_limits_or_access_controls": true
+  },
+  "sources": [
+    {
+      "source_id": "watv-home-ko",
+      "name": "WATV 한국어 공식 홈페이지",
+      "canonical_url": "https://watv.org/ko/",
+      "organization": "WMSCOG",
+      "official_evidence_urls": [
+        "https://watv.org/ko/"
+      ],
+      "verified_at": "2026-11-29",
+      "source_kind": "official_root",
+      "content_types": [
+        "site_navigation",
+        "sermon_metadata",
+        "media_metadata"
+      ],
+      "public_access_observation": "public_page_observed",
+      "robots": {
+        "status": "unknown",
+        "checked_at": null
+      },
+      "terms": {
+        "status": "unknown",
+        "url": null,
+        "checked_at": null
+      },
+      "rights": {
+        "status": "unknown",
+        "metadata_storage": "unknown",
+        "full_text_storage": "unknown",
+        "indexing": "unknown",
+        "quotation": "unknown",
+        "media_copy": "unknown",
+        "redistribution": "unknown"
+      },
+      "automation_gate": "blocked_pending_policy_review",
+      "notes": "공식 연결은 확인했으나 자동 접근·저장·색인·인용·복제·재배포 권한은 확인되지 않음. 수집기 자동 접근 금지."
+    },
+    {
+      "source_id": "watv-service-directory",
+      "name": "WATV 전체 서비스 디렉터리",
+      "canonical_url": "https://watv.org/ko/service/",
+      "organization": "WMSCOG",
+      "official_evidence_urls": [
+        "https://watv.org/ko/"
+      ],
+      "verified_at": "2026-11-29",
+      "source_kind": "official_service_directory",
+      "content_types": [
+        "official_service_links",
+        "official_channel_names"
+      ],
+      "public_access_observation": "public_page_observed",
+      "robots": {
+        "status": "unknown",
+        "checked_at": null
+      },
+      "terms": {
+        "status": "unknown",
+        "url": null,
+        "checked_at": null
+      },
+      "rights": {
+        "status": "unknown",
+        "metadata_storage": "unknown",
+        "full_text_storage": "unknown",
+        "indexing": "unknown",
+        "quotation": "unknown",
+        "media_copy": "unknown",
+        "redistribution": "unknown"
+      },
+      "automation_gate": "blocked_pending_policy_review",
+      "notes": "공식 연결은 확인했으나 자동 접근·저장·색인·인용·복제·재배포 권한은 확인되지 않음. 수집기 자동 접근 금지."
+    },
+    {
+      "source_id": "watv-guide-directory",
+      "name": "WATV 온라인 서비스 이용 가이드",
+      "canonical_url": "https://guide.watv.org/service/index.wmc",
+      "organization": "WMSCOG",
+      "official_evidence_urls": [
+        "https://watv.org/ko/service/"
+      ],
+      "verified_at": "2026-11-29",
+      "source_kind": "official_service_directory",
+      "content_types": [
+        "official_service_links"
+      ],
+      "public_access_observation": "public_page_observed",
+      "robots": {
+        "status": "unknown",
+        "checked_at": null
+      },
+      "terms": {
+        "status": "unknown",
+        "url": null,
+        "checked_at": null
+      },
+      "rights": {
+        "status": "unknown",
+        "metadata_storage": "unknown",
+        "full_text_storage": "unknown",
+        "indexing": "unknown",
+        "quotation": "unknown",
+        "media_copy": "unknown",
+        "redistribution": "unknown"
+      },
+      "automation_gate": "blocked_pending_policy_review",
+      "notes": "공식 연결은 확인했으나 자동 접근·저장·색인·인용·복제·재배포 권한은 확인되지 않음. 수집기 자동 접근 금지."
+    },
+    {
+      "source_id": "watv-sermon-list-ko",
+      "name": "WATV 한국어 설교 목록",
+      "canonical_url": "https://watv.org/ko/category/bible-word-ko/sermon-ko/",
+      "organization": "WMSCOG",
+      "official_evidence_urls": [
+        "https://watv.org/ko/"
+      ],
+      "verified_at": "2026-11-29",
+      "source_kind": "sermon_listing",
+      "content_types": [
+        "sermon_titles",
+        "sermon_urls",
+        "publication_metadata",
+        "listing_excerpts"
+      ],
+      "public_access_observation": "public_page_observed",
+      "robots": {
+        "status": "unknown",
+        "checked_at": null
+      },
+      "terms": {
+        "status": "unknown",
+        "url": null,
+        "checked_at": null
+      },
+      "rights": {
+        "status": "unknown",
+        "metadata_storage": "unknown",
+        "full_text_storage": "unknown",
+        "indexing": "unknown",
+        "quotation": "unknown",
+        "media_copy": "unknown",
+        "redistribution": "unknown"
+      },
+      "automation_gate": "blocked_pending_policy_review",
+      "notes": "공식 연결은 확인했으나 자동 접근·저장·색인·인용·복제·재배포 권한은 확인되지 않음. 수집기 자동 접근 금지."
+    },
+    {
+      "source_id": "watv-online-worship",
+      "name": "온라인 예배",
+      "canonical_url": "https://worship.watv.org/",
+      "organization": "WMSCOG",
+      "official_evidence_urls": [
+        "https://guide.watv.org/service/detail/16",
+        "https://watv.org/ko/service/"
+      ],
+      "verified_at": "2026-11-29",
+      "source_kind": "official_video_sermon_service",
+      "content_types": [
+        "sermon_video_metadata",
+        "official_media_links"
+      ],
+      "public_access_observation": "service_audience_all",
+      "robots": {
+        "status": "unknown",
+        "checked_at": null
+      },
+      "terms": {
+        "status": "unknown",
+        "url": null,
+        "checked_at": null
+      },
+      "rights": {
+        "status": "unknown",
+        "metadata_storage": "unknown",
+        "full_text_storage": "unknown",
+        "indexing": "unknown",
+        "quotation": "unknown",
+        "media_copy": "unknown",
+        "redistribution": "unknown"
+      },
+      "automation_gate": "blocked_pending_policy_review",
+      "notes": "공식 연결은 확인했으나 자동 접근·저장·색인·인용·복제·재배포 권한은 확인되지 않음. 수집기 자동 접근 금지."
+    },
+    {
+      "source_id": "watv-media-cast",
+      "name": "미디어 캐스트",
+      "canonical_url": "https://watvmedia.org/",
+      "organization": "WMSCOG",
+      "official_evidence_urls": [
+        "https://guide.watv.org/service/detail/12",
+        "https://watv.org/ko/service/"
+      ],
+      "verified_at": "2026-11-29",
+      "source_kind": "official_video_media_service",
+      "content_types": [
+        "video_titles",
+        "video_metadata",
+        "official_media_links"
+      ],
+      "public_access_observation": "service_audience_all",
+      "robots": {
+        "status": "unknown",
+        "checked_at": null
+      },
+      "terms": {
+        "status": "unknown",
+        "url": null,
+        "checked_at": null
+      },
+      "rights": {
+        "status": "unknown",
+        "metadata_storage": "unknown",
+        "full_text_storage": "unknown",
+        "indexing": "unknown",
+        "quotation": "unknown",
+        "media_copy": "unknown",
+        "redistribution": "unknown"
+      },
+      "automation_gate": "blocked_pending_policy_review",
+      "notes": "공식 연결은 확인했으나 자동 접근·저장·색인·인용·복제·재배포 권한은 확인되지 않음. 수집기 자동 접근 금지."
+    },
+    {
+      "source_id": "watv-words-truth",
+      "name": "말씀과 진리",
+      "canonical_url": "https://bible.watv.org/",
+      "organization": "WMSCOG",
+      "official_evidence_urls": [
+        "https://guide.watv.org/service/detail/47",
+        "https://guide.watv.org/service/index.wmc"
+      ],
+      "verified_at": "2026-11-29",
+      "source_kind": "official_bible_teaching_service",
+      "content_types": [
+        "bible_teaching_metadata",
+        "official_content_links"
+      ],
+      "public_access_observation": "service_audience_all",
+      "robots": {
+        "status": "unknown",
+        "checked_at": null
+      },
+      "terms": {
+        "status": "unknown",
+        "url": null,
+        "checked_at": null
+      },
+      "rights": {
+        "status": "unknown",
+        "metadata_storage": "unknown",
+        "full_text_storage": "unknown",
+        "indexing": "unknown",
+        "quotation": "unknown",
+        "media_copy": "unknown",
+        "redistribution": "unknown"
+      },
+      "automation_gate": "blocked_pending_policy_review",
+      "notes": "공식 연결은 확인했으나 자동 접근·저장·색인·인용·복제·재배포 권한은 확인되지 않음. 수집기 자동 접근 금지."
+    }
+  ]
+}
