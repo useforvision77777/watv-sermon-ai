@@ -49,3 +49,27 @@
 - 마지막 구조 검증: 2026-11-29 (JSON 파싱, 필수 키, source_id 중복, WMSCOG 범위, 권리 미확인 시 자동 접근 차단 불변조건 확인)
 
 현재 7개 항목은 **공식 출처 후보/식별 레코드**다. 자동 수집 허가를 뜻하지 않는다. 모든 항목의 권리 상태와 robots.txt/약관은 미확인이고 `automation_gate=blocked_pending_policy_review`다. 공식 YouTube 채널 이름이 WATV 서비스 페이지에 나열되어 있는 것은 확인했지만, 채널별 고유 URL/ID와 연결 관계를 직접 확인하지 못해 아직 레지스트리에 넣지 않았다.
+
+
+## WATV가 연결한 공식 YouTube 채널
+
+2026-11-29에 [WATV 전체 서비스 페이지](https://watv.org/ko/service/)의 'YouTube 공식 채널' 링크를 열어 14개 고유 채널 URL 핸들을 레지스트리에 추가했다. '꿈나무 놀이터'와 '학생 TV'는 동일한 링크로 연결되어 하나의 레코드로 관리한다.
+
+| 채널명 | 공식 페이지 링크에서 확인한 URL |
+|---|---|
+| ASEZ WAO 직장인청년봉사단 | https://www.youtube.com/@ASEZWAO |
+| ASEZ 대학생 봉사단 | https://www.youtube.com/@ASEZ |
+| Church of God TUBE | https://www.youtube.com/@wmscog_tube |
+| 고앤컴 | https://www.youtube.com/@wmscog_go_come |
+| 교회소개영상 | https://www.youtube.com/@WorldMissionSocietyChurchofGod |
+| 그리스도 안상홍님 | https://www.youtube.com/@Ahnsahnghong_official |
+| 꿈나무 놀이터 / 학생 TV | https://www.youtube.com/@wmscog_student |
+| 사막에 뜨는 별 | https://www.youtube.com/@wmscog_star |
+| 새노래 | https://www.youtube.com/@wmscog_newsong |
+| 새노래 스트리밍 | https://www.youtube.com/@wmscog_streaming |
+| 어머니 하나님 | https://www.youtube.com/@JerusalemMother |
+| 전시회 ON | https://www.youtube.com/@wmscog_exhibition |
+| 하나님의 교회 미디어 | https://www.youtube.com/@wmscog_media |
+| 하나님의교회 세계복음선교협회 | https://www.youtube.com/@WMSCOG |
+
+주의: 위 URL 핸들은 WATV 페이지의 공식 채널 링크 목적지로 확인한 값이다. 일부 YouTube 페이지는 열람 제한으로 페이지 본문을 확인하지 못했다. 불변 channel ID, 영상별 출처, 콘텐츠 유형은 추가 확인 대상이다. 따라서 모든 채널은 권리 상태 unknown 및 자동화 차단으로 등록되어 있으며 수집을 시작하지 않는다.
