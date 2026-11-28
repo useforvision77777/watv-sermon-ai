@@ -152,3 +152,23 @@ WATV 홈페이지 및 공식 서비스 디렉터리를 추가 확인했다.
 - https://guide.watv.org/service/detail/47
 - https://guide.watv.org/notice/4
 - https://guide.watv.org/notice.wmc
+
+
+### 2026-11-29 공식 YouTube 링크 목적지 확인
+WATV 전체 서비스 페이지의 'YouTube 공식 채널' 항목을 열어 14개 고유 URL 핸들을 확인했다. '꿈나무 놀이터'와 '학생 TV'는 같은 링크로 연결되어 하나의 채널 레코드로 합쳤다. 확인된 핸들:
+- ASEZ WAO 직장인청년봉사단: https://www.youtube.com/@ASEZWAO
+- ASEZ 대학생 봉사단: https://www.youtube.com/@ASEZ
+- Church of God TUBE: https://www.youtube.com/@wmscog_tube
+- 고앤컴: https://www.youtube.com/@wmscog_go_come
+- 교회소개영상: https://www.youtube.com/@WorldMissionSocietyChurchofGod
+- 그리스도 안상홍님: https://www.youtube.com/@Ahnsahnghong_official
+- 꿈나무 놀이터 / 학생 TV: https://www.youtube.com/@wmscog_student
+- 사막에 뜨는 별: https://www.youtube.com/@wmscog_star
+- 새노래: https://www.youtube.com/@wmscog_newsong
+- 새노래 스트리밍: https://www.youtube.com/@wmscog_streaming
+- 어머니 하나님: https://www.youtube.com/@JerusalemMother
+- 전시회 ON: https://www.youtube.com/@wmscog_exhibition
+- 하나님의 교회 미디어: https://www.youtube.com/@wmscog_media
+- 하나님의교회 세계복음선교협회: https://www.youtube.com/@WMSCOG
+
+일부 YouTube 페이지는 크기 제한 또는 요청 제한으로 본문을 열지 못했으나 WATV 페이지에 표시된 링크의 목적지 URL은 확인했다. 따라서 공식 연결 증거는 WATV 링크 자체로 보존하고, immutable channel ID 및 채널 내 설교 콘텐츠 분류는 미확인으로 남겼다. 자동 수집은 여전히 차단 상태다.
