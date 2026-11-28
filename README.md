@@ -17,6 +17,13 @@ WATV 설교 자료를 출처와 함께 정리·검색하고, 원문 근거를 �
 6. **저작권 준수:** 허용된 범위에서만 원문과 미디어를 저장·재배포합니다.
 7. **무료 운영 지향:** 유료 API나 유료 인프라에 의존하지 않는 구조를 우선 검토합니다. 무료 서비스의 사용량 제한과 변경 가능성은 문서화합니다.
 
+## 문서 안내
+- [문서 구조 및 작업별 읽기 안내](docs/README.md)
+- [아키텍처 설계 기준](docs/architecture/README.md)
+- [공식 출처 레지스트리](docs/sources/REGISTRY.md)
+- [ADR 결정 기록 안내](docs/decisions/README.md)
+- [운영 절차 안내](docs/runbooks/README.md)
+
 ## 운영 및 기록
 - [운영 및 재귀적 개선 프로토콜](OPERATING_SYSTEM.md)
 - [WATV 사이트 조사 기록](SITE_RESEARCH.md)
