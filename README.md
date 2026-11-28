@@ -19,6 +19,7 @@ WATV 설교 자료를 출처와 함께 정리·검색하고, 원문 근거를 �
 
 ## 운영 및 기록
 - [운영 및 재귀적 개선 프로토콜](OPERATING_SYSTEM.md)
+- [WATV 사이트 조사 기록](SITE_RESEARCH.md)
 - [프로젝트 대화 및 작업 로그](CONVERSATION_LOG.md)
 - [프로젝트 개요](PROJECT.md)
 - [요구사항](REQUIREMENTS.md)
