@@ -73,3 +73,10 @@
 | 하나님의교회 세계복음선교협회 | https://www.youtube.com/@WMSCOG |
 
 주의: 위 URL 핸들은 WATV 페이지의 공식 채널 링크 목적지로 확인한 값이다. 일부 YouTube 페이지는 열람 제한으로 페이지 본문을 확인하지 못했다. 불변 channel ID, 영상별 출처, 콘텐츠 유형은 추가 확인 대상이다. 따라서 모든 채널은 권리 상태 unknown 및 자동화 차단으로 등록되어 있으며 수집을 시작하지 않는다.
+
+
+## robots.txt 1차 확인 기록 (2026-11-29)
+
+- WATV, WATV 가이드, 온라인 예배, 미디어 캐스트, 말씀과 진리 도메인의 `/robots.txt`는 이번 확인 도구에서 열리지 않았다. 이는 robots 규칙이 없거나 허용한다는 뜻이 아니므로 상태를 `unknown`으로 유지한다.
+- YouTube 공통 robots.txt는 확인했다. `/api/`, `/feeds/videos.xml`, `/file_download`, `/get_video`, `/get_video_info`, `/youtubei/` 등 일부 경로에 Disallow 지시가 있다. 이는 해당 경로에 대한 지시이며, 다른 페이지 경로가 자동 수집에 허용된다는 의미로 확대 해석하지 않는다.
+- 모든 출처의 자동화 게이트는 계속 차단 상태다. robots.txt만으로 저작권·약관·저장·색인·인용·재배포 권한을 결정하지 않는다.
