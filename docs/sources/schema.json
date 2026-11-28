@@ -1,0 +1,242 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/useforvision77777/watv-sermon-ai/blob/main/docs/sources/schema.json",
+  "title": "WATV Sermon AI Source Registry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "registry_version",
+    "organization_scope",
+    "updated_at",
+    "policy",
+    "sources"
+  ],
+  "properties": {
+    "registry_version": {
+      "type": "string"
+    },
+    "organization_scope": {
+      "const": "World Mission Society Church of God (WMSCOG)"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "default_deny",
+        "official_affiliation_does_not_grant_content_reuse",
+        "public_access_does_not_grant_automation_or_storage_rights",
+        "automation_allowed_only_when_policy_and_rights_verified",
+        "never_bypass_login_captcha_rate_limits_or_access_controls"
+      ],
+      "properties": {
+        "default_deny": {
+          "const": true
+        },
+        "official_affiliation_does_not_grant_content_reuse": {
+          "const": true
+        },
+        "public_access_does_not_grant_automation_or_storage_rights": {
+          "const": true
+        },
+        "automation_allowed_only_when_policy_and_rights_verified": {
+          "const": true
+        },
+        "never_bypass_login_captcha_rate_limits_or_access_controls": {
+          "const": true
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/source"
+      },
+      "minItems": 1
+    }
+  },
+  "$defs": {
+    "permission": {
+      "enum": [
+        "unknown",
+        "allowed",
+        "not_allowed",
+        "conditional"
+      ]
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_id",
+        "name",
+        "canonical_url",
+        "organization",
+        "official_evidence_urls",
+        "verified_at",
+        "source_kind",
+        "content_types",
+        "public_access_observation",
+        "robots",
+        "terms",
+        "rights",
+        "automation_gate",
+        "notes"
+      ],
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "canonical_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "organization": {
+          "const": "WMSCOG"
+        },
+        "official_evidence_urls": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "uri"
+          },
+          "minItems": 1
+        },
+        "verified_at": {
+          "type": "string",
+          "format": "date"
+        },
+        "source_kind": {
+          "type": "string"
+        },
+        "content_types": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "public_access_observation": {
+          "enum": [
+            "public_page_observed",
+            "service_audience_all",
+            "not_checked",
+            "restricted_or_login_required"
+          ]
+        },
+        "robots": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "checked_at"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "unknown",
+                "allowed",
+                "disallowed",
+                "mixed"
+              ]
+            },
+            "checked_at": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "format": "date"
+            }
+          }
+        },
+        "terms": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "url",
+            "checked_at"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "unknown",
+                "reviewed",
+                "not_found"
+              ]
+            },
+            "url": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "format": "uri"
+            },
+            "checked_at": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "format": "date"
+            }
+          }
+        },
+        "rights": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "metadata_storage",
+            "full_text_storage",
+            "indexing",
+            "quotation",
+            "media_copy",
+            "redistribution"
+          ],
+          "properties": {
+            "status": {
+              "$ref": "#/$defs/permission"
+            },
+            "metadata_storage": {
+              "$ref": "#/$defs/permission"
+            },
+            "full_text_storage": {
+              "$ref": "#/$defs/permission"
+            },
+            "indexing": {
+              "$ref": "#/$defs/permission"
+            },
+            "quotation": {
+              "$ref": "#/$defs/permission"
+            },
+            "media_copy": {
+              "$ref": "#/$defs/permission"
+            },
+            "redistribution": {
+              "$ref": "#/$defs/permission"
+            }
+          }
+        },
+        "automation_gate": {
+          "enum": [
+            "blocked_pending_policy_review",
+            "metadata_only_after_approval",
+            "approved_limited",
+            "approved_full"
+          ]
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}
