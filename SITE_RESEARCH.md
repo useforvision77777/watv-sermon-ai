@@ -93,3 +93,35 @@ robots.txt URL 열람은 조사 도구에서 실패했고, 별도 실행 환경�
 - 공식 온라인 예배 안내: https://guide.watv.org/service/detail/16
 - 공식 미디어 캐스트 안내: https://guide.watv.org/service/detail/12
 - 개인정보 처리방침(콘텐츠 이용 허락과 별개): https://guide.watv.org/pledge/agreePrivacy.jsp?LANG=KOR
+
+
+## 8. 공식 출처 범위 확장 조사 (2026-11-29)
+
+WATV 홈페이지 및 공식 서비스 디렉터리를 추가 확인했다.
+- WATV 메인: https://watv.org/ko/
+- 전체 서비스: https://watv.org/ko/service/
+- 공식 서비스 디렉터리: https://guide.watv.org/service/index.wmc
+- WATV 가이드는 미디어 캐스트(https://watvmedia.org)를 공식 유튜브 채널·설교·소식 영상 콘텐츠 서비스로 소개하고, 온라인 예배(https://worship.watv.org)도 영상 설교 서비스로 안내한다.
+- 서비스 목록에는 말씀과 진리(https://bible.watv.org), 어머니 하나님, 그리스도 안상홍님, 하나님의 교회 지식사전, 오디오 설교 등 신앙/성경 콘텐츠 서비스가 확인된다.
+- 전체 서비스 페이지에는 하나님의교회 세계복음선교협회, 하나님의 교회 미디어, 어머니 하나님, 그리스도 안상홍님, Church of God TUBE 등 공식 YouTube 채널 항목이 안내된다.
+
+### 출처 진위 판별 원칙
+1. WATV 공식 도메인 또는 공식 서비스 디렉터리/가이드에서 직접 연결된 사이트를 우선 등록한다.
+2. YouTube 채널은 WATV 공식 서비스 페이지에 등재되거나 WATV 사이트에서 공식 채널로 연결되는 경우에만 자동 수집 대상으로 승인한다.
+3. '하나님의 교회'라는 명칭만으로 소속을 판정하지 않는다. WMSCOG 공식 출처임을 확인할 수 없는 사이트·채널·영상은 제외하거나 수동 검토한다.
+4. 공식 연결 근거(URL, 확인일, 링크가 표시된 페이지, 설명)를 출처 레코드에 보존한다.
+
+### 수집·보관 정책의 구분
+사용자 요구에 따라 로그인 없이 공개된 WATV 및 공식 연결 출처의 자료는 폭넓은 수집 후보로 본다. 단, 각 자료는 다음을 별도로 판정한다: 공개 열람 가능 여부, 자동 접근 허용 여부, 메타데이터 저장, 본문/자막/전사 저장, 미디어 원본 저장, 검색 색인/임베딩, 인용, 외부 재배포. 공개 접근 또는 유튜브 광고 수익화 여부만으로 이 모든 권한이 자동으로 허용된다고 단정하지 않는다. 로그인·CAPTCHA·차단·속도 제한 등 접근 통제는 우회하지 않는다.
+
+### 이번 추가 조사에서 확인한 공식 출처
+- https://watv.org/ko/
+- https://watv.org/ko/service/
+- https://guide.watv.org/service/index.wmc
+- https://guide.watv.org/service/detail/12
+- https://guide.watv.org/service/detail/16
+- https://watvmedia.watv.org/
+- https://bible.watv.org/
+- 공식 서비스 목록의 YouTube 채널 항목
+
+주의: 위 목록은 확인된 시작점이며, 아직 전체 연결 사이트/채널을 모두 수집한 완전한 인벤토리는 아니다.
