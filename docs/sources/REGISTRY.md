@@ -39,3 +39,13 @@
 
 ## 제외 및 검토 대기
 현재 확인된 동명 타 교단/개인 채널의 구체 목록은 아직 조사하지 않았다. 따라서 자동 수집기는 이 레지스트리에 등록되지 않은 도메인/채널을 기본 거부(deny-by-default)해야 한다.
+
+
+## 기계 판독 가능한 레지스트리
+
+- 데이터: [registry.json](registry.json)
+- JSON Schema: [schema.json](schema.json)
+- 스키마 버전: 1.0.0
+- 마지막 구조 검증: 2026-11-29 (JSON 파싱, 필수 키, source_id 중복, WMSCOG 범위, 권리 미확인 시 자동 접근 차단 불변조건 확인)
+
+현재 7개 항목은 **공식 출처 후보/식별 레코드**다. 자동 수집 허가를 뜻하지 않는다. 모든 항목의 권리 상태와 robots.txt/약관은 미확인이고 `automation_gate=blocked_pending_policy_review`다. 공식 YouTube 채널 이름이 WATV 서비스 페이지에 나열되어 있는 것은 확인했지만, 채널별 고유 URL/ID와 연결 관계를 직접 확인하지 못해 아직 레지스트리에 넣지 않았다.
