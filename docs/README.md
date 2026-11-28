@@ -39,3 +39,4 @@
 
 ## 새 대화에서 이어가기
 - [대화 간 작업 재개 안내](CONTINUATION.md) — 새 대화에 붙여넣을 프롬프트와 저장소 재확인 절차
+- [기계 판독 가능한 출처 레지스트리](sources/registry.json) 및 [JSON Schema](sources/schema.json) — 공식 출처 후보와 권리/자동화 게이트
