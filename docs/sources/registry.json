@@ -267,6 +267,524 @@
       },
       "automation_gate": "blocked_pending_policy_review",
       "notes": "공식 연결은 확인했으나 자동 접근·저장·색인·인용·복제·재배포 권한은 확인되지 않음. 수집기 자동 접근 금지."
+    },
+    {
+      "source_id": "youtube-asezwao",
+      "name": "ASEZ WAO 직장인청년봉사단",
+      "canonical_url": "https://www.youtube.com/@ASEZWAO",
+      "organization": "WMSCOG",
+      "official_evidence_urls": [
+        "https://watv.org/ko/service/"
+      ],
+      "verified_at": "2026-11-29",
+      "source_kind": "official_youtube_channel",
+      "content_types": [
+        "channel_metadata",
+        "video_metadata",
+        "sermon_or_media_metadata"
+      ],
+      "public_access_observation": "not_checked",
+      "robots": {
+        "status": "unknown",
+        "checked_at": null
+      },
+      "terms": {
+        "status": "unknown",
+        "url": null,
+        "checked_at": null
+      },
+      "rights": {
+        "status": "unknown",
+        "metadata_storage": "unknown",
+        "full_text_storage": "unknown",
+        "indexing": "unknown",
+        "quotation": "unknown",
+        "media_copy": "unknown",
+        "redistribution": "unknown"
+      },
+      "automation_gate": "blocked_pending_policy_review",
+      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인."
+    },
+    {
+      "source_id": "youtube-asez",
+      "name": "ASEZ 대학생 봉사단",
+      "canonical_url": "https://www.youtube.com/@ASEZ",
+      "organization": "WMSCOG",
+      "official_evidence_urls": [
+        "https://watv.org/ko/service/"
+      ],
+      "verified_at": "2026-11-29",
+      "source_kind": "official_youtube_channel",
+      "content_types": [
+        "channel_metadata",
+        "video_metadata",
+        "sermon_or_media_metadata"
+      ],
+      "public_access_observation": "not_checked",
+      "robots": {
+        "status": "unknown",
+        "checked_at": null
+      },
+      "terms": {
+        "status": "unknown",
+        "url": null,
+        "checked_at": null
+      },
+      "rights": {
+        "status": "unknown",
+        "metadata_storage": "unknown",
+        "full_text_storage": "unknown",
+        "indexing": "unknown",
+        "quotation": "unknown",
+        "media_copy": "unknown",
+        "redistribution": "unknown"
+      },
+      "automation_gate": "blocked_pending_policy_review",
+      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인."
+    },
+    {
+      "source_id": "youtube-wmscog-tube",
+      "name": "Church of God TUBE",
+      "canonical_url": "https://www.youtube.com/@wmscog_tube",
+      "organization": "WMSCOG",
+      "official_evidence_urls": [
+        "https://watv.org/ko/service/"
+      ],
+      "verified_at": "2026-11-29",
+      "source_kind": "official_youtube_channel",
+      "content_types": [
+        "channel_metadata",
+        "video_metadata",
+        "sermon_or_media_metadata"
+      ],
+      "public_access_observation": "not_checked",
+      "robots": {
+        "status": "unknown",
+        "checked_at": null
+      },
+      "terms": {
+        "status": "unknown",
+        "url": null,
+        "checked_at": null
+      },
+      "rights": {
+        "status": "unknown",
+        "metadata_storage": "unknown",
+        "full_text_storage": "unknown",
+        "indexing": "unknown",
+        "quotation": "unknown",
+        "media_copy": "unknown",
+        "redistribution": "unknown"
+      },
+      "automation_gate": "blocked_pending_policy_review",
+      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인."
+    },
+    {
+      "source_id": "youtube-go-come",
+      "name": "고앤컴",
+      "canonical_url": "https://www.youtube.com/@wmscog_go_come",
+      "organization": "WMSCOG",
+      "official_evidence_urls": [
+        "https://watv.org/ko/service/"
+      ],
+      "verified_at": "2026-11-29",
+      "source_kind": "official_youtube_channel",
+      "content_types": [
+        "channel_metadata",
+        "video_metadata",
+        "sermon_or_media_metadata"
+      ],
+      "public_access_observation": "not_checked",
+      "robots": {
+        "status": "unknown",
+        "checked_at": null
+      },
+      "terms": {
+        "status": "unknown",
+        "url": null,
+        "checked_at": null
+      },
+      "rights": {
+        "status": "unknown",
+        "metadata_storage": "unknown",
+        "full_text_storage": "unknown",
+        "indexing": "unknown",
+        "quotation": "unknown",
+        "media_copy": "unknown",
+        "redistribution": "unknown"
+      },
+      "automation_gate": "blocked_pending_policy_review",
+      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인."
+    },
+    {
+      "source_id": "youtube-intro",
+      "name": "교회소개영상",
+      "canonical_url": "https://www.youtube.com/@WorldMissionSocietyChurchofGod",
+      "organization": "WMSCOG",
+      "official_evidence_urls": [
+        "https://watv.org/ko/service/"
+      ],
+      "verified_at": "2026-11-29",
+      "source_kind": "official_youtube_channel",
+      "content_types": [
+        "channel_metadata",
+        "video_metadata",
+        "sermon_or_media_metadata"
+      ],
+      "public_access_observation": "not_checked",
+      "robots": {
+        "status": "unknown",
+        "checked_at": null
+      },
+      "terms": {
+        "status": "unknown",
+        "url": null,
+        "checked_at": null
+      },
+      "rights": {
+        "status": "unknown",
+        "metadata_storage": "unknown",
+        "full_text_storage": "unknown",
+        "indexing": "unknown",
+        "quotation": "unknown",
+        "media_copy": "unknown",
+        "redistribution": "unknown"
+      },
+      "automation_gate": "blocked_pending_policy_review",
+      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인."
+    },
+    {
+      "source_id": "youtube-ahnsahnghong",
+      "name": "그리스도 안상홍님",
+      "canonical_url": "https://www.youtube.com/@Ahnsahnghong_official",
+      "organization": "WMSCOG",
+      "official_evidence_urls": [
+        "https://watv.org/ko/service/"
+      ],
+      "verified_at": "2026-11-29",
+      "source_kind": "official_youtube_channel",
+      "content_types": [
+        "channel_metadata",
+        "video_metadata",
+        "sermon_or_media_metadata"
+      ],
+      "public_access_observation": "not_checked",
+      "robots": {
+        "status": "unknown",
+        "checked_at": null
+      },
+      "terms": {
+        "status": "unknown",
+        "url": null,
+        "checked_at": null
+      },
+      "rights": {
+        "status": "unknown",
+        "metadata_storage": "unknown",
+        "full_text_storage": "unknown",
+        "indexing": "unknown",
+        "quotation": "unknown",
+        "media_copy": "unknown",
+        "redistribution": "unknown"
+      },
+      "automation_gate": "blocked_pending_policy_review",
+      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인."
+    },
+    {
+      "source_id": "youtube-student",
+      "name": "꿈나무 놀이터 / 학생 TV",
+      "canonical_url": "https://www.youtube.com/@wmscog_student",
+      "organization": "WMSCOG",
+      "official_evidence_urls": [
+        "https://watv.org/ko/service/"
+      ],
+      "verified_at": "2026-11-29",
+      "source_kind": "official_youtube_channel",
+      "content_types": [
+        "channel_metadata",
+        "video_metadata",
+        "sermon_or_media_metadata"
+      ],
+      "public_access_observation": "not_checked",
+      "robots": {
+        "status": "unknown",
+        "checked_at": null
+      },
+      "terms": {
+        "status": "unknown",
+        "url": null,
+        "checked_at": null
+      },
+      "rights": {
+        "status": "unknown",
+        "metadata_storage": "unknown",
+        "full_text_storage": "unknown",
+        "indexing": "unknown",
+        "quotation": "unknown",
+        "media_copy": "unknown",
+        "redistribution": "unknown"
+      },
+      "automation_gate": "blocked_pending_policy_review",
+      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인."
+    },
+    {
+      "source_id": "youtube-star",
+      "name": "사막에 뜨는 별",
+      "canonical_url": "https://www.youtube.com/@wmscog_star",
+      "organization": "WMSCOG",
+      "official_evidence_urls": [
+        "https://watv.org/ko/service/"
+      ],
+      "verified_at": "2026-11-29",
+      "source_kind": "official_youtube_channel",
+      "content_types": [
+        "channel_metadata",
+        "video_metadata",
+        "sermon_or_media_metadata"
+      ],
+      "public_access_observation": "not_checked",
+      "robots": {
+        "status": "unknown",
+        "checked_at": null
+      },
+      "terms": {
+        "status": "unknown",
+        "url": null,
+        "checked_at": null
+      },
+      "rights": {
+        "status": "unknown",
+        "metadata_storage": "unknown",
+        "full_text_storage": "unknown",
+        "indexing": "unknown",
+        "quotation": "unknown",
+        "media_copy": "unknown",
+        "redistribution": "unknown"
+      },
+      "automation_gate": "blocked_pending_policy_review",
+      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인."
+    },
+    {
+      "source_id": "youtube-newsong",
+      "name": "새노래",
+      "canonical_url": "https://www.youtube.com/@wmscog_newsong",
+      "organization": "WMSCOG",
+      "official_evidence_urls": [
+        "https://watv.org/ko/service/"
+      ],
+      "verified_at": "2026-11-29",
+      "source_kind": "official_youtube_channel",
+      "content_types": [
+        "channel_metadata",
+        "video_metadata",
+        "sermon_or_media_metadata"
+      ],
+      "public_access_observation": "not_checked",
+      "robots": {
+        "status": "unknown",
+        "checked_at": null
+      },
+      "terms": {
+        "status": "unknown",
+        "url": null,
+        "checked_at": null
+      },
+      "rights": {
+        "status": "unknown",
+        "metadata_storage": "unknown",
+        "full_text_storage": "unknown",
+        "indexing": "unknown",
+        "quotation": "unknown",
+        "media_copy": "unknown",
+        "redistribution": "unknown"
+      },
+      "automation_gate": "blocked_pending_policy_review",
+      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인."
+    },
+    {
+      "source_id": "youtube-newsong-streaming",
+      "name": "새노래 스트리밍",
+      "canonical_url": "https://www.youtube.com/@wmscog_streaming",
+      "organization": "WMSCOG",
+      "official_evidence_urls": [
+        "https://watv.org/ko/service/"
+      ],
+      "verified_at": "2026-11-29",
+      "source_kind": "official_youtube_channel",
+      "content_types": [
+        "channel_metadata",
+        "video_metadata",
+        "sermon_or_media_metadata"
+      ],
+      "public_access_observation": "not_checked",
+      "robots": {
+        "status": "unknown",
+        "checked_at": null
+      },
+      "terms": {
+        "status": "unknown",
+        "url": null,
+        "checked_at": null
+      },
+      "rights": {
+        "status": "unknown",
+        "metadata_storage": "unknown",
+        "full_text_storage": "unknown",
+        "indexing": "unknown",
+        "quotation": "unknown",
+        "media_copy": "unknown",
+        "redistribution": "unknown"
+      },
+      "automation_gate": "blocked_pending_policy_review",
+      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인."
+    },
+    {
+      "source_id": "youtube-jerusalem-mother",
+      "name": "어머니 하나님",
+      "canonical_url": "https://www.youtube.com/@JerusalemMother",
+      "organization": "WMSCOG",
+      "official_evidence_urls": [
+        "https://watv.org/ko/service/"
+      ],
+      "verified_at": "2026-11-29",
+      "source_kind": "official_youtube_channel",
+      "content_types": [
+        "channel_metadata",
+        "video_metadata",
+        "sermon_or_media_metadata"
+      ],
+      "public_access_observation": "not_checked",
+      "robots": {
+        "status": "unknown",
+        "checked_at": null
+      },
+      "terms": {
+        "status": "unknown",
+        "url": null,
+        "checked_at": null
+      },
+      "rights": {
+        "status": "unknown",
+        "metadata_storage": "unknown",
+        "full_text_storage": "unknown",
+        "indexing": "unknown",
+        "quotation": "unknown",
+        "media_copy": "unknown",
+        "redistribution": "unknown"
+      },
+      "automation_gate": "blocked_pending_policy_review",
+      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인."
+    },
+    {
+      "source_id": "youtube-exhibition",
+      "name": "전시회 ON",
+      "canonical_url": "https://www.youtube.com/@wmscog_exhibition",
+      "organization": "WMSCOG",
+      "official_evidence_urls": [
+        "https://watv.org/ko/service/"
+      ],
+      "verified_at": "2026-11-29",
+      "source_kind": "official_youtube_channel",
+      "content_types": [
+        "channel_metadata",
+        "video_metadata",
+        "sermon_or_media_metadata"
+      ],
+      "public_access_observation": "not_checked",
+      "robots": {
+        "status": "unknown",
+        "checked_at": null
+      },
+      "terms": {
+        "status": "unknown",
+        "url": null,
+        "checked_at": null
+      },
+      "rights": {
+        "status": "unknown",
+        "metadata_storage": "unknown",
+        "full_text_storage": "unknown",
+        "indexing": "unknown",
+        "quotation": "unknown",
+        "media_copy": "unknown",
+        "redistribution": "unknown"
+      },
+      "automation_gate": "blocked_pending_policy_review",
+      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인."
+    },
+    {
+      "source_id": "youtube-media",
+      "name": "하나님의 교회 미디어",
+      "canonical_url": "https://www.youtube.com/@wmscog_media",
+      "organization": "WMSCOG",
+      "official_evidence_urls": [
+        "https://watv.org/ko/service/"
+      ],
+      "verified_at": "2026-11-29",
+      "source_kind": "official_youtube_channel",
+      "content_types": [
+        "channel_metadata",
+        "video_metadata",
+        "sermon_or_media_metadata"
+      ],
+      "public_access_observation": "not_checked",
+      "robots": {
+        "status": "unknown",
+        "checked_at": null
+      },
+      "terms": {
+        "status": "unknown",
+        "url": null,
+        "checked_at": null
+      },
+      "rights": {
+        "status": "unknown",
+        "metadata_storage": "unknown",
+        "full_text_storage": "unknown",
+        "indexing": "unknown",
+        "quotation": "unknown",
+        "media_copy": "unknown",
+        "redistribution": "unknown"
+      },
+      "automation_gate": "blocked_pending_policy_review",
+      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인."
+    },
+    {
+      "source_id": "youtube-wmscog",
+      "name": "하나님의교회 세계복음선교협회",
+      "canonical_url": "https://www.youtube.com/@WMSCOG",
+      "organization": "WMSCOG",
+      "official_evidence_urls": [
+        "https://watv.org/ko/service/"
+      ],
+      "verified_at": "2026-11-29",
+      "source_kind": "official_youtube_channel",
+      "content_types": [
+        "channel_metadata",
+        "video_metadata",
+        "sermon_or_media_metadata"
+      ],
+      "public_access_observation": "not_checked",
+      "robots": {
+        "status": "unknown",
+        "checked_at": null
+      },
+      "terms": {
+        "status": "unknown",
+        "url": null,
+        "checked_at": null
+      },
+      "rights": {
+        "status": "unknown",
+        "metadata_storage": "unknown",
+        "full_text_storage": "unknown",
+        "indexing": "unknown",
+        "quotation": "unknown",
+        "media_copy": "unknown",
+        "redistribution": "unknown"
+      },
+      "automation_gate": "blocked_pending_policy_review",
+      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인."
     }
   ]
 }
