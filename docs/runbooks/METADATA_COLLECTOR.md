@@ -26,6 +26,7 @@
     {
       "title": "페이지에 표시된 정확한 제목",
       "canonical_url": "https://watv.org/ko/bible_word/example/",
+      "source_url": "https://watv.org/ko/bible_word/example/",
       "published_at": null,
       "preacher": null,
       "category": null,
@@ -80,3 +81,12 @@ npm run collect:metadata -- --source watv-sermon-list-ko --output /tmp/sermons-p
 온라인 예배 목록에서 제목과 재생 시간이 표시되는 것을 확인했고, 미디어 캐스트 설교 목록에서 분류와 제목이 표시되는 것을 확인했다. 이번 검증은 공개 페이지 열람 관찰이며, 수집기 HTTP 요청/대량 수집을 실행한 결과가 아니다. 검색 결과에 나타난 항목 수는 전체 설교 수나 수집 완료 수로 간주하지 않는다. 개별 원문 URL, 게시일, 설교자 필드는 각 상세 페이지에서 별도로 확인해야 한다.
 
 이번 표본 확인으로 `행위대로 갚으시는 하나님` 1건의 제목·게시일(2026-11-02)·공식 상세 URL을 확인해 `app/data/sermons.json`에 수동 검수 레코드로 추가했다. 설교자와 분류는 상세 페이지에서 확인되지 않아 null로 두었다. 자동화 게이트는 차단 상태로 유지한다.
+
+
+## 표본 수동 검수 기록 (2026-11-29)
+- 표본 관찰 JSON: `docs/sources/manual-observations/2026-11-29-sermon-sample.json`
+- 공식 상세 페이지 6건을 열어 제목·게시일·설교 분류(페이지의 '설교' 분류)를 확인했다.
+- 설교자 이름은 확인되지 않아 모두 null로 유지했다.
+- 6건의 canonical URL은 기존 데이터셋과 대조했고 중복이 없어 추가했다.
+- 개별 상세 URL을 각 레코드의 `source_url`로 저장하고, 관찰 JSON에는 목록 페이지를 발견 출처로 별도 기록했다.
+- 이 기록은 공개 웹 페이지 열람 및 수동 검수이며, 수집기 자동 네트워크 접근은 수행하지 않았다.
