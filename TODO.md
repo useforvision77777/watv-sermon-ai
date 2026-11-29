@@ -69,7 +69,7 @@
 - [x] 바닐라 HTML/CSS/JavaScript 모바일 웹 검색 UI 소스 작성
 - [x] 제목 검색 및 WATV 원문 링크 연결 구현
 - [ ] 실제 모바일 브라우저 테스트 및 접근성 점검
-- [ ] JSON Schema validator를 이용한 CI 검증 추가
+- [x] JSON Schema 원칙에 맞춘 의존성 없는 메타데이터 검증 스크립트 및 GitHub Actions CI 추가 (필수 필드·중복 ID·등록 출처 호스트·권리 enum·본문/미디어 필드 제외 검사; 실제 JSON Schema validator는 미사용)
 - [ ] 수동 메타데이터 등록·검수 runbook 작성
 - [ ] GitHub Pages 배포 설정 및 공개 전 확인
 
