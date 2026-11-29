@@ -1,0 +1,102 @@
+{
+  "source_id": "watv-home-ko",
+  "source_url": "https://watv.org/ko/category/bible-word-ko/sermon-ko/",
+  "collected_at": "2026-11-29T22:38:00+09:00",
+  "verification_method": "manual_public_browser_review",
+  "listing_structure": {
+    "pagination": "Page 1 displays numbered links 1-18 and a next link; page/2, page/3, and page/18 are publicly linked. This is a pagination UI observation, not a total sermon count.",
+    "sort_controls": "No list-specific sort control was visible in the inspected listing pages.",
+    "search": "A generic site-wide Search watv.org input is visible; no list-specific sermon search control was observed.",
+    "detail_links": "Sermon titles/excerpts link to same-host /ko/bible_word/<slug>/ detail pages. Detail pages show a title, publication date, and the '설교' breadcrumb; preacher name was not visible in sampled detail headers."
+  },
+  "records": [
+    {
+      "title": "만나와 안식일",
+      "canonical_url": "https://watv.org/ko/bible_word/manna-sabbath/",
+      "source_url": "https://watv.org/ko/bible_word/manna-sabbath/",
+      "listing_source_url": "https://watv.org/ko/category/bible-word-ko/sermon-ko/page/2/",
+      "listing_page": 2,
+      "published_at": "2025-10-02",
+      "preacher": null,
+      "category": "설교",
+      "verification_status": "verified"
+    },
+    {
+      "title": "무에서 유를 창조하신 하나님",
+      "canonical_url": "https://watv.org/ko/bible_word/creation-god/",
+      "source_url": "https://watv.org/ko/bible_word/creation-god/",
+      "listing_source_url": "https://watv.org/ko/category/bible-word-ko/sermon-ko/page/2/",
+      "listing_page": 2,
+      "published_at": "2025-09-24",
+      "preacher": null,
+      "category": "설교",
+      "verification_status": "verified"
+    },
+    {
+      "title": "영적 성지순례",
+      "canonical_url": "https://watv.org/ko/bible_word/spiritual-pilgrimage/",
+      "source_url": "https://watv.org/ko/bible_word/spiritual-pilgrimage/",
+      "listing_source_url": "https://watv.org/ko/category/bible-word-ko/sermon-ko/page/2/",
+      "listing_page": 2,
+      "published_at": "2025-09-17",
+      "preacher": null,
+      "category": "설교",
+      "verification_status": "verified"
+    },
+    {
+      "title": "사랑의 계명",
+      "canonical_url": "https://watv.org/ko/bible_word/commandments-of-love/",
+      "source_url": "https://watv.org/ko/bible_word/commandments-of-love/",
+      "listing_source_url": "https://watv.org/ko/category/bible-word-ko/sermon-ko/page/2/",
+      "listing_page": 2,
+      "published_at": "2025-09-10",
+      "preacher": null,
+      "category": "설교",
+      "verification_status": "verified"
+    },
+    {
+      "title": "천국 시민권을 가진 자들",
+      "canonical_url": "https://watv.org/ko/bible_word/heavenly-citizenship/",
+      "source_url": "https://watv.org/ko/bible_word/heavenly-citizenship/",
+      "listing_source_url": "https://watv.org/ko/category/bible-word-ko/sermon-ko/page/3/",
+      "listing_page": 3,
+      "published_at": "2024-07-17",
+      "preacher": null,
+      "category": "설교",
+      "verification_status": "verified"
+    },
+    {
+      "title": "열매 맺는 환경과 하나님의 섭리",
+      "canonical_url": "https://watv.org/ko/bible_word/gods-providence/",
+      "source_url": "https://watv.org/ko/bible_word/gods-providence/",
+      "listing_source_url": "https://watv.org/ko/category/bible-word-ko/sermon-ko/page/3/",
+      "listing_page": 3,
+      "published_at": "2024-07-10",
+      "preacher": null,
+      "category": "설교",
+      "verification_status": "verified"
+    },
+    {
+      "title": "유월절과 하나님의 가족",
+      "canonical_url": "https://watv.org/ko/bible_word/passover-gods-family/",
+      "source_url": "https://watv.org/ko/bible_word/passover-gods-family/",
+      "listing_source_url": "https://watv.org/ko/category/bible-word-ko/sermon-ko/page/3/",
+      "listing_page": 3,
+      "published_at": "2024-07-03",
+      "preacher": null,
+      "category": "설교",
+      "verification_status": "verified"
+    },
+    {
+      "title": "사랑과 전도",
+      "canonical_url": "https://watv.org/ko/bible_word/love-and-evangelism/",
+      "source_url": "https://watv.org/ko/bible_word/love-and-evangelism/",
+      "listing_source_url": "https://watv.org/ko/category/bible-word-ko/sermon-ko/page/3/",
+      "listing_page": 3,
+      "published_at": "2024-06-26",
+      "preacher": null,
+      "category": "설교",
+      "verification_status": "verified"
+    }
+  ]
+}
