@@ -20,3 +20,5 @@
 - 공식 출처 후보 레지스트리를 JSON 및 JSON Schema로 구조화하고, 권리 미확인 시 자동 수집 차단 상태를 데이터로 강제
 
 - WATV 공식 서비스 페이지에서 연결하는 YouTube 채널 14개 고유 URL 핸들을 출처 후보 레지스트리에 추가(불변 ID·권리·자동화는 미확인/차단)
+
+- robots.txt 확인 시도 결과 기록: YouTube 일부 경로 Disallow 확인, WATV 계열 robots는 접근 실패로 unknown 유지; 자동화 차단 지속
