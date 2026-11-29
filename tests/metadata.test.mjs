@@ -10,7 +10,11 @@ const registry = {
   }]
 };
 const schema = {
-  $schema: "https://json-schema.org/draft/2020-12/schema"
+  $schema: "https://json-schema.org/draft/2020-12/schema",
+  required: [
+    "sermon_id", "title", "canonical_url", "source_id",
+    "source_verified_at", "recorded_at", "updated_at", "acquisition_method", "rights"
+  ]
 };
 const validRecord = () => ({
   sermon_id: "watv-2026-11-24-sample",
