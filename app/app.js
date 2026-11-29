@@ -49,7 +49,22 @@ function render(records, total) {
     durationTerm.textContent = "재생 시간";
     const durationValue = document.createElement("dd");
     durationValue.textContent = formatDuration(record.duration_seconds);
-    meta.append(dateTerm, dateValue, durationTerm, durationValue);
+    meta.append(dateTerm, dateValue);
+    if (record.preacher) {
+      const preacherTerm = document.createElement("dt");
+      preacherTerm.textContent = "설교자";
+      const preacherValue = document.createElement("dd");
+      preacherValue.textContent = record.preacher;
+      meta.append(preacherTerm, preacherValue);
+    }
+    if (record.category) {
+      const categoryTerm = document.createElement("dt");
+      categoryTerm.textContent = "분류";
+      const categoryValue = document.createElement("dd");
+      categoryValue.textContent = record.category;
+      meta.append(categoryTerm, categoryValue);
+    }
+    meta.append(durationTerm, durationValue);
 
     const link = document.createElement("a");
     link.className = "source-link";
