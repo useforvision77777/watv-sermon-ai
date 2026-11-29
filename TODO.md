@@ -77,3 +77,6 @@
 - [x] WATV 공식 페이지에서 공식 YouTube 채널 14개 고유 URL 핸들을 확인해 후보 레지스트리에 등록
 - [ ] YouTube 채널 핸들별 불변 channel ID와 설교 관련 영상 범위를 확인
 - [ ] 레지스트리의 robots.txt·약관·권리 상태를 출처별로 확인
+
+- [ ] WATV 계열 5개 도메인의 robots.txt를 대체 가능한 공식/직접 경로로 재확인 (현재 웹 도구 접근 실패, 상태 unknown)
+- [ ] YouTube robots.txt의 Disallow 경로와 계획된 메타데이터 수집 경로를 대조하고 YouTube 약관/API 정책 확인
