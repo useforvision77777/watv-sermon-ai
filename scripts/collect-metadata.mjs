@@ -28,7 +28,7 @@ function sourceHost(source) {
 }
 
 function isRealDate(value) {
-  if (typeof value !== "string" || !/^\\d{4}-\\d{2}-\\d{2}$/.test(value)) return false;
+  if (typeof value !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
   const [year, month, day] = value.split("-").map(Number);
   const date = new Date(Date.UTC(year, month - 1, day));
   return date.getUTCFullYear() === year && date.getUTCMonth() === month - 1 && date.getUTCDate() === day;
@@ -45,7 +45,7 @@ function validateObservedItem(item, source, sourceUrl) {
   if (listing.protocol !== "https:" || listing.hostname.toLowerCase() !== sourceHost(source)) {
     throw new Error("source_url must be HTTPS and match the registered source host.");
   }
-  if (item.published_at != null && !/^\d{4}-\d{2}-\d{2}$/.test(item.published_at)) throw new Error("published_at must be YYYY-MM-DD or null.");
+  if (item.published_at != null && !isRealDate(item.published_at)) throw new Error("published_at must be YYYY-MM-DD or null.");
   if (item.preacher != null && (typeof item.preacher !== "string" || item.preacher.length > 160)) throw new Error("preacher must be a string or null.");
   if (item.category != null && (typeof item.category !== "string" || item.category.length > 160)) throw new Error("category must be a string or null.");
   if (!["verified", "needs_review"].includes(item.verification_status)) throw new Error("verification_status must be verified or needs_review.");
