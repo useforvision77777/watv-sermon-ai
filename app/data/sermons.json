@@ -22,7 +22,12 @@
         "transcription": "unknown",
         "media_copy": "unknown",
         "redistribution": "unknown"
-      }
+      },
+      "preacher": null,
+      "category": null,
+      "source_url": "https://watv.org/ko/bible_word/gods-called-ones/",
+      "collected_at": "2026-11-29T09:22:00+09:00",
+      "verification_status": "verified"
     }
   ]
 }
