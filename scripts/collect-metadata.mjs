@@ -155,7 +155,7 @@ export function parseJsonLdObservations(html, source) {
       published_at: date,
       preacher: author,
       category: typeof item.articleSection === "string" ? item.articleSection : null,
-      verification_status: "verified"
+      verification_status: "needs_review"
     });
   }
   return { source_id: source.source_id, source_url: sourceUrl, records };
