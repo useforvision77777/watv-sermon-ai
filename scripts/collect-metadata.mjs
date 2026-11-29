@@ -164,7 +164,9 @@ export async function collectFromSource(source) {
   if (response.status >= 300 && response.status < 400) throw new Error("Redirect encountered; refusing to follow automatically.");
   if (!response.ok) throw new Error(`Source request failed: HTTP ${response.status}`);
   if (!(response.headers.get("content-type") || "").includes("text/html")) throw new Error("Source did not return HTML.");
-  const length = Number(response.headers.get("content-length") || 0);\n  if (length > 2_000_000) throw new Error("Source response exceeded the 2 MB safety limit.");\n  const html = await response.text();
+  const length = Number(response.headers.get("content-length") || 0);
+  if (length > 2_000_000) throw new Error("Source response exceeded the 2 MB safety limit.");
+  const html = await response.text();
   if (html.length > 2_000_000) throw new Error("Source response exceeded the 2 MB safety limit.");
   return parseJsonLdObservations(html, source);
 }
