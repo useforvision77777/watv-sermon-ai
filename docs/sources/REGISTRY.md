@@ -48,7 +48,7 @@
 - 스키마 버전: 1.0.0
 - 마지막 구조 검증: 2026-11-29 (JSON 파싱, 필수 키, source_id 중복, WMSCOG 범위, 권리 미확인 시 자동 접근 차단 불변조건 확인)
 
-현재 7개 항목은 **공식 출처 후보/식별 레코드**다. 자동 수집 허가를 뜻하지 않는다. 모든 항목의 권리 상태와 robots.txt/약관은 미확인이고 `automation_gate=blocked_pending_policy_review`다. 공식 YouTube 채널 이름이 WATV 서비스 페이지에 나열되어 있는 것은 확인했지만, 채널별 고유 URL/ID와 연결 관계를 직접 확인하지 못해 아직 레지스트리에 넣지 않았다.
+현재 21개 항목은 **공식 출처 후보/식별 레코드**다. 자동 수집 허가를 뜻하지 않는다. 모든 항목의 권리 상태는 미확인이고 `automation_gate=blocked_pending_policy_review`다. WATV 계열 robots/약관/API는 unknown이며, YouTube 14개 채널은 공통 이용약관을 검토하고 공식 Data API 문서를 확인했지만 채널별 권리 허락은 unknown이다. 세부 내용은 `ACCESS_POLICY_REVIEW.md` 참조.
 
 
 ## WATV가 연결한 공식 YouTube 채널
@@ -79,7 +79,7 @@
 
 - WATV, WATV 가이드, 온라인 예배, 미디어 캐스트, 말씀과 진리 도메인의 `/robots.txt`는 이번 확인 도구에서 열리지 않았다. 이는 robots 규칙이 없거나 허용한다는 뜻이 아니므로 상태를 `unknown`으로 유지한다.
 - YouTube 공통 robots.txt는 확인했다. `/api/`, `/feeds/videos.xml`, `/file_download`, `/get_video`, `/get_video_info`, `/youtubei/` 등 일부 경로에 Disallow 지시가 있다. 이는 해당 경로에 대한 지시이며, 다른 페이지 경로가 자동 수집에 허용된다는 의미로 확대 해석하지 않는다.
-- 모든 출처의 자동화 게이트는 계속 차단 상태다. robots.txt만으로 저작권·약관·저장·색인·인용·재배포 권한을 결정하지 않는다.
+- 모든 출처의 자동화 게이트는 계속 차단 상태다. robots.txt만으로 저작권·약관·저장·색인·인용·재배포 권한을 결정하지 않는다. YouTube 약관 검토 결과는 `ACCESS_POLICY_REVIEW.md`에 정리했으며, WATV의 약관 상태와 권리 상태는 여전히 unknown이다.
 
 
 ## 2026-11-29 이용약관·API 재조사 보완
