@@ -31,6 +31,8 @@ WATV 설교 자료를 출처와 함께 정리·검색하고, 원문 근거를 �
 - [운영 절차 안내](docs/runbooks/README.md)
 - [설교 메타데이터 수동 등록·검수 절차](docs/runbooks/MANUAL_METADATA.md)
 - [모바일 브라우저 및 접근성 QA](docs/runbooks/MOBILE_QA.md)
+- [실제 Android/iOS 기기 QA 시나리오](docs/runbooks/DEVICE_QA.md)
+- [공개 배포 전 점검표](docs/runbooks/PUBLIC_RELEASE_CHECKLIST.md)
 
 ## 운영 및 기록
 - [운영 및 재귀적 개선 프로토콜](OPERATING_SYSTEM.md)
@@ -44,7 +46,7 @@ WATV 설교 자료를 출처와 함께 정리·검색하고, 원문 근거를 �
 - [변경 기록](CHANGELOG.md)
 
 ## 현재 상태
-메타데이터만 검색하는 정적 모바일 웹 MVP 소스가 추가되었습니다. 수동 등록·검수 절차와 Node.js 메타데이터 테스트가 포함됩니다. Playwright/axe 기반 Chromium QA를 추가했고 GitHub Actions 실행 #6에서 7개 브라우저 테스트가 모두 통과했습니다. 실제 Android/iOS 기기 및 TalkBack/VoiceOver 테스트는 아직 별도 확인 대상입니다. GitHub Pages는 아직 활성화되지 않았으며, 자동 수집기·DB·전문 검색/RAG·AI 답변은 구현 전입니다.
+메타데이터만 검색하는 정적 모바일 웹 MVP 소스가 추가되었습니다. 수동 등록·검수 절차와 Node.js 메타데이터 테스트가 포함됩니다. Playwright/axe 기반 Chromium QA는 GitHub Actions 실행 #6에서 7개 브라우저 테스트가 통과했습니다. 실제 Android/iOS 기기 및 TalkBack/VoiceOver 검증은 별도 실행 기록이 필요하며 아직 완료된 것으로 간주하지 않습니다. 실제 기기 테스트 시나리오와 공개 배포 전 점검표를 문서화했습니다. GitHub Pages는 아직 활성화되지 않았으며, 자동 수집기·DB·전문 검색/RAG·AI 답변은 구현 전입니다.
 
 ## 자료 출처
 - WATV 설교 카테고리: https://watv.org/ko/category/bible-word-ko/sermon-ko/
