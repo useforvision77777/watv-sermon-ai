@@ -34,6 +34,6 @@ jobs:
       - name: Install test dependencies
         run: npm install --no-package-lock
       - name: Install Chromium
-        run: npx playwright install --with-deps chromium
+        run: npx playwright install chromium
       - name: Run mobile browser and accessibility tests
         run: npm run test:e2e
