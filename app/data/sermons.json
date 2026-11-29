@@ -28,6 +28,31 @@
       "source_url": "https://watv.org/ko/bible_word/gods-called-ones/",
       "collected_at": "2026-11-29T09:22:00+09:00",
       "verification_status": "verified"
+    },
+    {
+      "sermon_id": "watv-god-repays-deeds-2026-11-02",
+      "title": "행위대로 갚으시는 하나님",
+      "canonical_url": "https://watv.org/ko/bible_word/god-repays-deeds/",
+      "published_at": "2026-11-02",
+      "preacher": null,
+      "category": null,
+      "source_id": "watv-home-ko",
+      "source_url": "https://watv.org/ko/bible_word/god-repays-deeds/",
+      "source_verified_at": "2026-11-29",
+      "collected_at": "2026-11-29T16:44:00+09:00",
+      "recorded_at": "2026-11-29T16:44:00+09:00",
+      "updated_at": "2026-11-29T16:44:00+09:00",
+      "verification_status": "verified",
+      "acquisition_method": "manual_review",
+      "rights": {
+        "metadata_storage": "unknown",
+        "full_text_storage": "unknown",
+        "full_text_indexing": "unknown",
+        "quotation": "unknown",
+        "transcription": "unknown",
+        "media_copy": "unknown",
+        "redistribution": "unknown"
+      }
     }
   ]
 }
