@@ -24,7 +24,7 @@ test("search, clear control, result count, and focus restoration work", async ({
 
   await search.fill("존재하지 않는 설교");
   await expect(page.getByText("검색 결과가 없습니다. 다른 제목으로 검색해 보세요.")).toBeVisible();
-  await expect(page.locator("#result-count")).toHaveText("0 / 2건");
+  await expect(page.locator("#result-count")).toHaveText("0 / 8건");
 
   const clear = page.getByRole("button", { name: "지우기" });
   await expect(clear).toBeVisible();
