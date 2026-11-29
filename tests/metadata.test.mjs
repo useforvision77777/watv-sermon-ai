@@ -93,3 +93,9 @@ test("rejects unexpected record fields", () => {
   const record = { ...validRecord(), invented_summary: "not part of the metadata model" };
   assert.ok(validateDataset(dataset(record), registry, schema).some(error => error.includes("unexpected field")));
 });
+
+test("rejects provenance URLs outside the registered official host", () => {
+  const record = { ...validRecord(), source_url: "https://example.com/copied-page" };
+  const errors = validateDataset(dataset(record), registry, schema);
+  assert.ok(errors.some(error => error.includes("source_url")));
+});
