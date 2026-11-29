@@ -5,9 +5,9 @@ const readJson = (path) => JSON.parse(readFileSync(new URL(path, import.meta.url
 
 const requiredFields = [
   "sermon_id", "title", "canonical_url", "source_id",
-  "source_verified_at", "recorded_at", "updated_at", "acquisition_method", "rights"
+  "source_verified_at", "source_url", "collected_at", "verification_status", "recorded_at", "updated_at", "acquisition_method", "rights"
 ];
-const optionalFields = ["published_at", "duration_seconds"];
+const optionalFields = ["published_at", "duration_seconds", "preacher", "category"];
 const rightFields = [
   "metadata_storage", "full_text_storage", "full_text_indexing",
   "quotation", "transcription", "media_copy", "redistribution"
@@ -73,7 +73,7 @@ export function validateDataset(dataset, registry, schema) {
     if (typeof record.title !== "string" || record.title.trim().length === 0 || record.title.length > 300) {
       errors.push(`${label}: title must contain 1 to 300 characters`);
     }
-    if (!isRealDate(record.source_verified_at)) errors.push(`${label}: invalid source_verified_at`);
+    if (!isRealDate(record.source_verified_at)) errors.push(`${label}: invalid source_verified_at`);\n    if (!isIsoDateTime(record.collected_at)) errors.push(`${label}: invalid collected_at`);\n    if (!["verified", "needs_review"].includes(record.verification_status)) errors.push(`${label}: invalid verification_status`);\n    for (const field of ["preacher", "category"]) {\n      if (record[field] !== undefined && record[field] !== null && (typeof record[field] !== "string" || record[field].length > 160)) errors.push(`${label}: invalid ${field}`);\n    }
     if (!isIsoDateTime(record.recorded_at)) errors.push(`${label}: invalid recorded_at`);
     if (!isIsoDateTime(record.updated_at)) errors.push(`${label}: invalid updated_at`);
     if (record.published_at !== undefined && record.published_at !== null && !isRealDate(record.published_at)) {
