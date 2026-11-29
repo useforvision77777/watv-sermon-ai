@@ -10,27 +10,35 @@
   <script src="./app.js" defer></script>
 </head>
 <body>
-  <main class="shell">
+  <a class="skip-link" href="#main-content">본문 바로가기</a>
+  <main id="main-content" class="shell">
     <header class="top">
       <p class="eyebrow">WMSCOG · 공식 출처 링크 디렉터리</p>
       <h1>WATV Sermon AI</h1>
       <p class="intro">설교 제목과 기본 정보를 검색하고, 원문은 WATV 공식 페이지에서 확인하세요.</p>
     </header>
+
     <section class="search-panel" aria-labelledby="search-heading">
       <h2 id="search-heading">설교 검색</h2>
       <label for="query">설교 제목으로 검색</label>
-      <input id="query" type="search" placeholder="예: 하나님의 부르심" autocomplete="off">
-      <p class="hint">현재 버전은 등록된 제목 메타데이터만 검색합니다.</p>
+      <div class="search-row">
+        <input id="query" type="search" placeholder="예: 하나님의 부르심" autocomplete="off" aria-describedby="search-hint">
+        <button id="clear-search" class="clear-button" type="button" hidden>지우기</button>
+      </div>
+      <p id="search-hint" class="hint">현재 버전은 등록된 제목 메타데이터만 검색합니다.</p>
     </section>
+
     <section class="results" aria-labelledby="results-heading">
       <div class="results-head">
         <h2 id="results-heading">설교 목록</h2>
         <span id="result-count" class="count" aria-live="polite">불러오는 중…</span>
       </div>
-      <div id="sermon-list" class="sermon-list" aria-live="polite">
+      <p id="search-status" class="sr-only" role="status" aria-live="polite"></p>
+      <div id="sermon-list" class="sermon-list">
         <p class="empty">목록을 불러오고 있습니다.</p>
       </div>
     </section>
+
     <footer class="footer">
       <p>이 서비스는 WATV/WMSCOG의 공식 서비스가 아닙니다. 원문과 미디어는 복제·보관하지 않으며 공식 출처로 연결합니다.</p>
       <p id="dataset-date" class="dataset-date"></p>
