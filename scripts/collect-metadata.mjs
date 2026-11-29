@@ -164,7 +164,7 @@ export async function collectFromSource(source) {
   if (response.status >= 300 && response.status < 400) throw new Error("Redirect encountered; refusing to follow automatically.");
   if (!response.ok) throw new Error(`Source request failed: HTTP ${response.status}`);
   if (!(response.headers.get("content-type") || "").includes("text/html")) throw new Error("Source did not return HTML.");
-  const html = await response.text();
+  const length = Number(response.headers.get("content-length") || 0);\n  if (length > 2_000_000) throw new Error("Source response exceeded the 2 MB safety limit.");\n  const html = await response.text();
   if (html.length > 2_000_000) throw new Error("Source response exceeded the 2 MB safety limit.");
   return parseJsonLdObservations(html, source);
 }
@@ -183,12 +183,15 @@ async function main() {
     const source = registry.sources.find(entry => entry.source_id === sourceId);
     if (!source) throw new Error(`Unknown source_id: ${sourceId}`);
     observations = await collectFromSource(source);
-  } else if (inputIndex !== -1) {
-    observations = readJson(args[inputIndex + 1]);
-  } else {
-    throw new Error("Usage: node scripts/collect-metadata.mjs --input <reviewed-observations.json> [--output <path>] OR --source <registered-source-id>");
+    const outputPath = outputIndex === -1 ? `${sourceId}-observations.json` : args[outputIndex + 1];
+    writeFileSync(outputPath, `${JSON.stringify(observations, null, 2)}\n`);
+    console.log(JSON.stringify({ extracted: observations.records.length, status: "needs_review", output: outputPath }));
+    return;
   }
-
+  if (inputIndex === -1) {
+    throw new Error("Usage: node scripts/collect-metadata.mjs --input <reviewed-observations.json> [--output <dataset.json>] OR --source <registered-source-id>");
+  }
+  observations = readJson(args[inputIndex + 1]);
   const result = importObservations({ observations, dataset, registry });
   const outputPath = outputIndex === -1 ? "app/data/sermons.json" : args[outputIndex + 1];
   writeFileSync(outputPath, `${JSON.stringify(result.dataset, null, 2)}\n`);
