@@ -73,7 +73,12 @@ export function validateDataset(dataset, registry, schema) {
     if (typeof record.title !== "string" || record.title.trim().length === 0 || record.title.length > 300) {
       errors.push(`${label}: title must contain 1 to 300 characters`);
     }
-    if (!isRealDate(record.source_verified_at)) errors.push(`${label}: invalid source_verified_at`);\n    if (!isIsoDateTime(record.collected_at)) errors.push(`${label}: invalid collected_at`);\n    if (!["verified", "needs_review"].includes(record.verification_status)) errors.push(`${label}: invalid verification_status`);\n    for (const field of ["preacher", "category"]) {\n      if (record[field] !== undefined && record[field] !== null && (typeof record[field] !== "string" || record[field].length > 160)) errors.push(`${label}: invalid ${field}`);\n    }
+    if (!isRealDate(record.source_verified_at)) errors.push(`${label}: invalid source_verified_at`);
+    if (!isIsoDateTime(record.collected_at)) errors.push(`${label}: invalid collected_at`);
+    if (!["verified", "needs_review"].includes(record.verification_status)) errors.push(`${label}: invalid verification_status`);
+    for (const field of ["preacher", "category"]) {
+      if (record[field] !== undefined && record[field] !== null && (typeof record[field] !== "string" || record[field].length > 160)) errors.push(`${label}: invalid ${field}`);
+    }
     if (!isIsoDateTime(record.recorded_at)) errors.push(`${label}: invalid recorded_at`);
     if (!isIsoDateTime(record.updated_at)) errors.push(`${label}: invalid updated_at`);
     if (record.published_at !== undefined && record.published_at !== null && !isRealDate(record.published_at)) {
@@ -91,8 +96,12 @@ export function validateDataset(dataset, registry, schema) {
       try {
         const target = new URL(record.canonical_url);
         const sourceUrl = new URL(source.canonical_url);
+        const provenanceUrl = new URL(record.source_url);
         if (target.protocol !== "https:" || target.hostname !== sourceUrl.hostname) {
           errors.push(`${label}: canonical_url must be HTTPS and match the registered source host`);
+        }
+        if (provenanceUrl.protocol !== "https:" || provenanceUrl.hostname !== sourceUrl.hostname) {
+          errors.push(`${label}: source_url must be HTTPS and match the registered source host`);
         }
       } catch {
         errors.push(`${label}: invalid canonical_url`);
