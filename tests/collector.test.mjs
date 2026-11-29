@@ -15,7 +15,6 @@ const dataset = { dataset_version: "0.1.0", updated_at: "2026-11-29", records: [
 const observation = (overrides = {}) => ({
   title: "검증된 설교 제목",
   canonical_url: "https://watv.org/ko/bible_word/verified-sermon/",
-  source_url: "https://watv.org/ko/bible_word/verified-sermon/",
   published_at: "2026-11-20",
   preacher: null,
   category: "믿음",
