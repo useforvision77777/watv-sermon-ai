@@ -3,7 +3,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "collect:metadata": "node scripts/collect-metadata.mjs",
+    "test:metadata": "node --test tests/*.test.mjs"
   },
   "devDependencies": {
     "@axe-core/playwright": "4.10.2",
