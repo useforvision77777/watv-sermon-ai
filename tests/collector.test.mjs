@@ -15,6 +15,7 @@ const dataset = { dataset_version: "0.1.0", updated_at: "2026-11-29", records: [
 const observation = (overrides = {}) => ({
   title: "검증된 설교 제목",
   canonical_url: "https://watv.org/ko/bible_word/verified-sermon/",
+  source_url: "https://watv.org/ko/bible_word/verified-sermon/",
   published_at: "2026-11-20",
   preacher: null,
   category: "믿음",
@@ -90,4 +91,17 @@ test("rejects impossible publication dates before writing output", () => {
     observations: { source_id: source.source_id, source_url: source.canonical_url, records: [observation({ published_at: "2026-02-31" })] },
     dataset, registry
   }), /published_at must be/);
+});
+
+test("uses a verified per-record detail URL as provenance", () => {
+  const detailUrl = "https://watv.org/ko/bible_word/verified-sermon/";
+  const result = importObservations({
+    observations: {
+      source_id: source.source_id,
+      source_url: source.canonical_url,
+      records: [observation({ source_url: detailUrl })]
+    },
+    dataset, registry, now: new Date("2026-11-29T08:00:00.000Z")
+  });
+  assert.equal(result.dataset.records[0].source_url, detailUrl);
 });
