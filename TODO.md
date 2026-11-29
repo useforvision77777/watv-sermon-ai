@@ -72,7 +72,10 @@
 - [x] Playwright 브라우저 QA 및 axe 접근성 자동화 테스트 작성
 - [x] GitHub Actions에 Chromium 기반 모바일 브라우저 QA 워크플로 추가
 - [x] GitHub Actions 브라우저 QA 실행 #6 성공 (Chromium, 7개 테스트 통과)
-- [ ] 실제 Android/iOS 기기 및 TalkBack/VoiceOver 수동 테스트
+- [x] 실제 Android/iOS 기기 및 TalkBack/VoiceOver 수동 QA 시나리오 작성
+- [x] 공개 배포 전 파일·권리·개인정보·보안·접근성 점검표 작성
+- [ ] 실제 Android/iOS 기기 및 TalkBack/VoiceOver 수동 테스트 실행 및 결과 기록
+- [ ] 공개 배포 체크리스트 실제 검토 및 승인
 - [x] 의존성 없는 메타데이터 검증기 강화 (필수 필드·날짜·중복 ID·HTTPS/등록 출처 호스트·권리 enum·본문/미디어 필드 제외 검사)
 - [x] Node.js 내장 test 기반 회귀 테스트 추가 (정상·중복·미등록 출처·URL·날짜·권리·본문 필드 등)
 - [x] 기존 메타데이터 CI 실행 #7 성공, 9개 테스트 통과
@@ -101,7 +104,7 @@
 
 
 ### 이용약관·API 재조사
-- [x] WATV 개인정보 처리방침 확인 및 콘텐츠 이용약관과 구분
+- [x] WATV 개인정보 처리방침과 콘텐츠 이용약관 구분
 - [x] WATV 계열 5개 robots.txt 재시도, 접근 불가 결과를 unknown으로 유지
 - [x] YouTube 이용약관 및 공식 API/개발자 정책 1차 검토
 - [ ] WATV 운영자에게 자동 접근·메타데이터 저장·본문 색인·인용·미디어 전사/저장 범위를 문의
