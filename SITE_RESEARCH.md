@@ -180,3 +180,30 @@ WATV 전체 서비스 페이지의 'YouTube 공식 채널' 항목을 열어 14�
 - 결과: 사용한 웹 확인 경로에서 해당 5개 URL을 열 수 없었다. 이는 파일이 없거나 크롤링을 허용/금지한다는 증거가 아니다. 각 출처 상태는 unknown으로 유지한다.
 - YouTube 공통 robots.txt는 열람 가능했다. `/api/`, `/feeds/videos.xml`, `/file_download`, `/get_video`, `/get_video_info`, `/youtubei/` 등을 Disallow로 명시한다. 특정 채널/영상 페이지의 허용 여부는 별도 경로와 약관 검토 없이 단정하지 않는다.
 - 결론: robots.txt 검토는 일부 진행됐으나 완료되지 않았다. 모든 자동화 게이트는 차단 상태를 유지한다.
+
+
+## 9. 이용약관·API·자동 접근 조건 재조사 (2026-11-29)
+
+### WATV 계열
+- 확인 문서: https://guide.watv.org/pledge/agreePrivacy.jsp. 표시된 적용일 2016-07-01. 회원관리, 서비스 개선, 통계, 가입 정보, IP·쿠키·이용/방문 기록, 안전조치 등을 설명한다.
+- 개인정보 처리방침은 콘텐츠 이용약관/라이선스가 아니므로 전문 저장, 색인, 인용, 미디어 복제·전사·보관, 재배포, 자동화 접근 허용 근거로 사용하지 않는다.
+- watv.org, guide.watv.org, worship.watv.org, watvmedia.org, bible.watv.org의 robots.txt 재시도는 도구에서 접근 불가. 모두 unknown.
+- WATV 공개 API 문서를 확인하지 못했으나 API 부재를 단정하지 않고 unknown.
+
+### YouTube 공식 채널
+- 이용약관: https://www.youtube.com/t/terms. 비로그인 일부 탐색/검색과 임베드 시청 기능이 있어도 자동 수집 허가를 뜻하지 않는다. 일반 자동화 접근을 제한하며 공개 검색엔진의 robots.txt 준수 또는 YouTube 사전 서면 허가를 예외로 둔다. 명시적 허가 없이 콘텐츠 다운로드·복제·배포를 제한한다.
+- 공식 API: https://developers.google.com/youtube/v3. API 프로젝트/자격증명 및 할당량이 적용된다.
+- 개발자 정책: https://developers.google.com/youtube/terms/developer-policies. 스크래핑/스크랩 데이터 취득 및 미문서화 API 사용 금지. 시청각 콘텐츠 다운로드·가져오기·백업·캐시·저장은 사전 서면 승인 없이 금지.
+- API 접근은 WATV/권리자의 저작권 허락을 대신하지 않는다. API 데이터 저장·갱신·삭제 정책은 실제 사용 시나리오별로 재검토한다.
+
+### 판정표
+| 출처군 | robots | 약관 | 공개 API | 권리 | 자동화 |
+|---|---|---|---|---|---|
+| WATV 메인/설교/서비스 | unknown | unknown | unknown | unknown | 차단 |
+| WATV 가이드 | unknown | unknown | unknown | unknown | 차단 |
+| 온라인 예배 | unknown | unknown | unknown | unknown | 차단 |
+| 미디어 캐스트 | unknown | unknown | unknown | unknown | 차단 |
+| 말씀과 진리 | unknown | unknown | unknown | unknown | 차단 |
+| WATV 공식 YouTube 14채널 | mixed | YouTube 약관 검토 | YouTube Data API v3 문서 확인 | unknown | 차단 |
+
+robots, API 문서, 공식 채널 링크는 기술 접근/플랫폼 정책/출처 소속의 근거일 뿐 콘텐츠 저작권 허락을 자동 부여하지 않는다.
