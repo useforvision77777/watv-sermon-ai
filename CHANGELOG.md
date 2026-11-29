@@ -22,3 +22,5 @@
 - WATV 공식 서비스 페이지에서 연결하는 YouTube 채널 14개 고유 URL 핸들을 출처 후보 레지스트리에 추가(불변 ID·권리·자동화는 미확인/차단)
 
 - robots.txt 확인 시도 결과 기록: YouTube 일부 경로 Disallow 확인, WATV 계열 robots는 접근 실패로 unknown 유지; 자동화 차단 지속
+
+- WATV 개인정보 처리방침과 YouTube 이용약관/API 개발자 정책을 구분 조사하고 출처별 API 상태를 레지스트리·스키마에 추가. WATV robots/API/약관은 unknown, YouTube 공식 API는 documented로 기록하되 스크래핑/미디어 저장 제한을 명시. 권리 unknown 및 자동화 차단 유지.
