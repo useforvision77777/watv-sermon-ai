@@ -61,7 +61,7 @@ npm run collect:metadata -- --source watv-sermon-list-ko --output /tmp/sermons-p
 
 현재 WATV 출처는 이 조건을 충족하지 않으므로 명령은 `AUTOMATION_BLOCKED`로 종료하고 네트워크 요청을 보내지 않는다. 로그인·CAPTCHA·차단·속도 제한·리디렉션은 우회하지 않는다. 자동 접근이 차단된 상태에서 테스트를 위해 임시로 게이트를 바꾸지 않는다.
 
-허용된 경우에도 한 번의 HTML 요청만 하고 JSON-LD의 VideoObject/Article/CreativeWork 메타데이터만 읽는다. 리디렉션은 따라가지 않고, 응답은 HTML 2MB 이하로 제한한다. 사이트 구조에 따라 구조화 데이터가 없으면 수집 건수는 0일 수 있다.
+허용된 경우에도 한 번의 HTML 요청만 하고 JSON-LD의 VideoObject/Article/CreativeWork 메타데이터만 읽는다. 자동 추출 결과는 항상 `needs_review` 상태의 별도 관찰 JSON 파일로 출력되며, 수동 검수 후 `verified`로 바꿔 `--input` 모드로 가져와야 운영 데이터에 들어간다. 리디렉션은 따라가지 않고, 응답은 HTML 2MB 이하로 제한한다. 사이트 구조에 따라 구조화 데이터가 없으면 수집 건수는 0일 수 있다.
 
 ## 검증과 중복 처리
 - 고유 ID는 공식 URL 해시를 포함해 결정적으로 생성한다.
