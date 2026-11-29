@@ -45,7 +45,14 @@
         "redistribution": "unknown"
       },
       "automation_gate": "blocked_pending_policy_review",
-      "notes": "공식 연결은 확인했으나 자동 접근·저장·색인·인용·복제·재배포 권한은 확인되지 않음. 수집기 자동 접근 금지. robots.txt 직접 열람을 시도했으나 현재 웹 확인 도구에서 URL 접근 불가; 정책 상태는 unknown 유지."
+      "notes": "공식 연결은 확인했으나 자동 접근·저장·색인·인용·복제·재배포 권한은 확인되지 않음. 수집기 자동 접근 금지. robots.txt 직접 열람을 시도했으나 현재 웹 확인 도구에서 URL 접근 불가; 정책 상태는 unknown 유지. WATV 개인정보 처리방침(https://guide.watv.org/pledge/agreePrivacy.jsp)은 확인했으나 콘텐츠 이용약관이 아니므로 terms.status는 unknown 유지.",
+      "api": {
+        "status": "unknown",
+        "name": null,
+        "documentation_url": null,
+        "checked_at": "2026-11-29",
+        "notes": "이번 조사에서 공개 API 문서를 확인하지 못함. API가 존재하지 않는다고 단정하지 않음."
+      }
     },
     {
       "source_id": "watv-service-directory",
@@ -81,7 +88,14 @@
         "redistribution": "unknown"
       },
       "automation_gate": "blocked_pending_policy_review",
-      "notes": "공식 연결은 확인했으나 자동 접근·저장·색인·인용·복제·재배포 권한은 확인되지 않음. 수집기 자동 접근 금지. robots.txt 직접 열람을 시도했으나 현재 웹 확인 도구에서 URL 접근 불가; 정책 상태는 unknown 유지."
+      "notes": "공식 연결은 확인했으나 자동 접근·저장·색인·인용·복제·재배포 권한은 확인되지 않음. 수집기 자동 접근 금지. robots.txt 직접 열람을 시도했으나 현재 웹 확인 도구에서 URL 접근 불가; 정책 상태는 unknown 유지. WATV 개인정보 처리방침(https://guide.watv.org/pledge/agreePrivacy.jsp)은 확인했으나 콘텐츠 이용약관이 아니므로 terms.status는 unknown 유지.",
+      "api": {
+        "status": "unknown",
+        "name": null,
+        "documentation_url": null,
+        "checked_at": "2026-11-29",
+        "notes": "이번 조사에서 공개 API 문서를 확인하지 못함. API가 존재하지 않는다고 단정하지 않음."
+      }
     },
     {
       "source_id": "watv-guide-directory",
@@ -116,7 +130,14 @@
         "redistribution": "unknown"
       },
       "automation_gate": "blocked_pending_policy_review",
-      "notes": "공식 연결은 확인했으나 자동 접근·저장·색인·인용·복제·재배포 권한은 확인되지 않음. 수집기 자동 접근 금지. robots.txt 직접 열람을 시도했으나 현재 웹 확인 도구에서 URL 접근 불가; 정책 상태는 unknown 유지."
+      "notes": "공식 연결은 확인했으나 자동 접근·저장·색인·인용·복제·재배포 권한은 확인되지 않음. 수집기 자동 접근 금지. robots.txt 직접 열람을 시도했으나 현재 웹 확인 도구에서 URL 접근 불가; 정책 상태는 unknown 유지. WATV 개인정보 처리방침(https://guide.watv.org/pledge/agreePrivacy.jsp)은 확인했으나 콘텐츠 이용약관이 아니므로 terms.status는 unknown 유지.",
+      "api": {
+        "status": "unknown",
+        "name": null,
+        "documentation_url": null,
+        "checked_at": "2026-11-29",
+        "notes": "이번 조사에서 공개 API 문서를 확인하지 못함. API가 존재하지 않는다고 단정하지 않음."
+      }
     },
     {
       "source_id": "watv-sermon-list-ko",
@@ -154,7 +175,14 @@
         "redistribution": "unknown"
       },
       "automation_gate": "blocked_pending_policy_review",
-      "notes": "공식 연결은 확인했으나 자동 접근·저장·색인·인용·복제·재배포 권한은 확인되지 않음. 수집기 자동 접근 금지. robots.txt 직접 열람을 시도했으나 현재 웹 확인 도구에서 URL 접근 불가; 정책 상태는 unknown 유지."
+      "notes": "공식 연결은 확인했으나 자동 접근·저장·색인·인용·복제·재배포 권한은 확인되지 않음. 수집기 자동 접근 금지. robots.txt 직접 열람을 시도했으나 현재 웹 확인 도구에서 URL 접근 불가; 정책 상태는 unknown 유지. WATV 개인정보 처리방침(https://guide.watv.org/pledge/agreePrivacy.jsp)은 확인했으나 콘텐츠 이용약관이 아니므로 terms.status는 unknown 유지.",
+      "api": {
+        "status": "unknown",
+        "name": null,
+        "documentation_url": null,
+        "checked_at": "2026-11-29",
+        "notes": "이번 조사에서 공개 API 문서를 확인하지 못함. API가 존재하지 않는다고 단정하지 않음."
+      }
     },
     {
       "source_id": "watv-online-worship",
@@ -191,7 +219,14 @@
         "redistribution": "unknown"
       },
       "automation_gate": "blocked_pending_policy_review",
-      "notes": "공식 연결은 확인했으나 자동 접근·저장·색인·인용·복제·재배포 권한은 확인되지 않음. 수집기 자동 접근 금지. robots.txt 직접 열람을 시도했으나 현재 웹 확인 도구에서 URL 접근 불가; 정책 상태는 unknown 유지."
+      "notes": "공식 연결은 확인했으나 자동 접근·저장·색인·인용·복제·재배포 권한은 확인되지 않음. 수집기 자동 접근 금지. robots.txt 직접 열람을 시도했으나 현재 웹 확인 도구에서 URL 접근 불가; 정책 상태는 unknown 유지. WATV 개인정보 처리방침(https://guide.watv.org/pledge/agreePrivacy.jsp)은 확인했으나 콘텐츠 이용약관이 아니므로 terms.status는 unknown 유지.",
+      "api": {
+        "status": "unknown",
+        "name": null,
+        "documentation_url": null,
+        "checked_at": "2026-11-29",
+        "notes": "이번 조사에서 공개 API 문서를 확인하지 못함. API가 존재하지 않는다고 단정하지 않음."
+      }
     },
     {
       "source_id": "watv-media-cast",
@@ -229,7 +264,14 @@
         "redistribution": "unknown"
       },
       "automation_gate": "blocked_pending_policy_review",
-      "notes": "공식 연결은 확인했으나 자동 접근·저장·색인·인용·복제·재배포 권한은 확인되지 않음. 수집기 자동 접근 금지. robots.txt 직접 열람을 시도했으나 현재 웹 확인 도구에서 URL 접근 불가; 정책 상태는 unknown 유지."
+      "notes": "공식 연결은 확인했으나 자동 접근·저장·색인·인용·복제·재배포 권한은 확인되지 않음. 수집기 자동 접근 금지. robots.txt 직접 열람을 시도했으나 현재 웹 확인 도구에서 URL 접근 불가; 정책 상태는 unknown 유지. WATV 개인정보 처리방침(https://guide.watv.org/pledge/agreePrivacy.jsp)은 확인했으나 콘텐츠 이용약관이 아니므로 terms.status는 unknown 유지.",
+      "api": {
+        "status": "unknown",
+        "name": null,
+        "documentation_url": null,
+        "checked_at": "2026-11-29",
+        "notes": "이번 조사에서 공개 API 문서를 확인하지 못함. API가 존재하지 않는다고 단정하지 않음."
+      }
     },
     {
       "source_id": "watv-words-truth",
@@ -266,7 +308,14 @@
         "redistribution": "unknown"
       },
       "automation_gate": "blocked_pending_policy_review",
-      "notes": "공식 연결은 확인했으나 자동 접근·저장·색인·인용·복제·재배포 권한은 확인되지 않음. 수집기 자동 접근 금지. robots.txt 직접 열람을 시도했으나 현재 웹 확인 도구에서 URL 접근 불가; 정책 상태는 unknown 유지."
+      "notes": "공식 연결은 확인했으나 자동 접근·저장·색인·인용·복제·재배포 권한은 확인되지 않음. 수집기 자동 접근 금지. robots.txt 직접 열람을 시도했으나 현재 웹 확인 도구에서 URL 접근 불가; 정책 상태는 unknown 유지. WATV 개인정보 처리방침(https://guide.watv.org/pledge/agreePrivacy.jsp)은 확인했으나 콘텐츠 이용약관이 아니므로 terms.status는 unknown 유지.",
+      "api": {
+        "status": "unknown",
+        "name": null,
+        "documentation_url": null,
+        "checked_at": "2026-11-29",
+        "notes": "이번 조사에서 공개 API 문서를 확인하지 못함. API가 존재하지 않는다고 단정하지 않음."
+      }
     },
     {
       "source_id": "youtube-asezwao",
@@ -289,9 +338,9 @@
         "checked_at": "2026-11-29"
       },
       "terms": {
-        "status": "unknown",
-        "url": null,
-        "checked_at": null
+        "status": "reviewed",
+        "url": "https://www.youtube.com/t/terms",
+        "checked_at": "2026-11-29"
       },
       "rights": {
         "status": "unknown",
@@ -303,7 +352,14 @@
         "redistribution": "unknown"
       },
       "automation_gate": "blocked_pending_policy_review",
-      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인. YouTube 공통 robots.txt는 2026-11-29 확인: /api/, /feeds/videos.xml, /file_download, /get_video*, /youtubei/ 등 일부 경로 Disallow. 해당 채널의 개별 페이지/영상 경로가 허용된다고 단정하지 않음."
+      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인. YouTube 공통 robots.txt는 2026-11-29 확인: /api/, /feeds/videos.xml, /file_download, /get_video*, /youtubei/ 등 일부 경로 Disallow. 해당 채널의 개별 페이지/영상 경로가 허용된다고 단정하지 않음. YouTube 이용약관 및 공식 API 정책 검토(2026-11-29): 일반 자동화 접근 제한, 공개 검색엔진 robots 준수 또는 사전 서면 허가 예외. 미문서화 API 및 스크래핑 금지. API 정책은 콘텐츠 권리자의 재사용 허락을 대체하지 않음.",
+      "api": {
+        "status": "documented",
+        "name": "YouTube Data API v3",
+        "documentation_url": "https://developers.google.com/youtube/v3",
+        "checked_at": "2026-11-29",
+        "notes": "공식 API 문서 및 API 이용약관/개발자 정책 확인. 자격증명·할당량·정책 준수가 필요하며, 미문서화 API·스크래핑·시청각 콘텐츠 다운로드/캐시/저장은 허용 근거가 아님. 콘텐츠 권리자의 별도 허락 필요."
+      }
     },
     {
       "source_id": "youtube-asez",
@@ -326,9 +382,9 @@
         "checked_at": "2026-11-29"
       },
       "terms": {
-        "status": "unknown",
-        "url": null,
-        "checked_at": null
+        "status": "reviewed",
+        "url": "https://www.youtube.com/t/terms",
+        "checked_at": "2026-11-29"
       },
       "rights": {
         "status": "unknown",
@@ -340,7 +396,14 @@
         "redistribution": "unknown"
       },
       "automation_gate": "blocked_pending_policy_review",
-      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인. YouTube 공통 robots.txt는 2026-11-29 확인: /api/, /feeds/videos.xml, /file_download, /get_video*, /youtubei/ 등 일부 경로 Disallow. 해당 채널의 개별 페이지/영상 경로가 허용된다고 단정하지 않음."
+      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인. YouTube 공통 robots.txt는 2026-11-29 확인: /api/, /feeds/videos.xml, /file_download, /get_video*, /youtubei/ 등 일부 경로 Disallow. 해당 채널의 개별 페이지/영상 경로가 허용된다고 단정하지 않음. YouTube 이용약관 및 공식 API 정책 검토(2026-11-29): 일반 자동화 접근 제한, 공개 검색엔진 robots 준수 또는 사전 서면 허가 예외. 미문서화 API 및 스크래핑 금지. API 정책은 콘텐츠 권리자의 재사용 허락을 대체하지 않음.",
+      "api": {
+        "status": "documented",
+        "name": "YouTube Data API v3",
+        "documentation_url": "https://developers.google.com/youtube/v3",
+        "checked_at": "2026-11-29",
+        "notes": "공식 API 문서 및 API 이용약관/개발자 정책 확인. 자격증명·할당량·정책 준수가 필요하며, 미문서화 API·스크래핑·시청각 콘텐츠 다운로드/캐시/저장은 허용 근거가 아님. 콘텐츠 권리자의 별도 허락 필요."
+      }
     },
     {
       "source_id": "youtube-wmscog-tube",
@@ -363,9 +426,9 @@
         "checked_at": "2026-11-29"
       },
       "terms": {
-        "status": "unknown",
-        "url": null,
-        "checked_at": null
+        "status": "reviewed",
+        "url": "https://www.youtube.com/t/terms",
+        "checked_at": "2026-11-29"
       },
       "rights": {
         "status": "unknown",
@@ -377,7 +440,14 @@
         "redistribution": "unknown"
       },
       "automation_gate": "blocked_pending_policy_review",
-      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인. YouTube 공통 robots.txt는 2026-11-29 확인: /api/, /feeds/videos.xml, /file_download, /get_video*, /youtubei/ 등 일부 경로 Disallow. 해당 채널의 개별 페이지/영상 경로가 허용된다고 단정하지 않음."
+      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인. YouTube 공통 robots.txt는 2026-11-29 확인: /api/, /feeds/videos.xml, /file_download, /get_video*, /youtubei/ 등 일부 경로 Disallow. 해당 채널의 개별 페이지/영상 경로가 허용된다고 단정하지 않음. YouTube 이용약관 및 공식 API 정책 검토(2026-11-29): 일반 자동화 접근 제한, 공개 검색엔진 robots 준수 또는 사전 서면 허가 예외. 미문서화 API 및 스크래핑 금지. API 정책은 콘텐츠 권리자의 재사용 허락을 대체하지 않음.",
+      "api": {
+        "status": "documented",
+        "name": "YouTube Data API v3",
+        "documentation_url": "https://developers.google.com/youtube/v3",
+        "checked_at": "2026-11-29",
+        "notes": "공식 API 문서 및 API 이용약관/개발자 정책 확인. 자격증명·할당량·정책 준수가 필요하며, 미문서화 API·스크래핑·시청각 콘텐츠 다운로드/캐시/저장은 허용 근거가 아님. 콘텐츠 권리자의 별도 허락 필요."
+      }
     },
     {
       "source_id": "youtube-go-come",
@@ -400,9 +470,9 @@
         "checked_at": "2026-11-29"
       },
       "terms": {
-        "status": "unknown",
-        "url": null,
-        "checked_at": null
+        "status": "reviewed",
+        "url": "https://www.youtube.com/t/terms",
+        "checked_at": "2026-11-29"
       },
       "rights": {
         "status": "unknown",
@@ -414,7 +484,14 @@
         "redistribution": "unknown"
       },
       "automation_gate": "blocked_pending_policy_review",
-      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인. YouTube 공통 robots.txt는 2026-11-29 확인: /api/, /feeds/videos.xml, /file_download, /get_video*, /youtubei/ 등 일부 경로 Disallow. 해당 채널의 개별 페이지/영상 경로가 허용된다고 단정하지 않음."
+      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인. YouTube 공통 robots.txt는 2026-11-29 확인: /api/, /feeds/videos.xml, /file_download, /get_video*, /youtubei/ 등 일부 경로 Disallow. 해당 채널의 개별 페이지/영상 경로가 허용된다고 단정하지 않음. YouTube 이용약관 및 공식 API 정책 검토(2026-11-29): 일반 자동화 접근 제한, 공개 검색엔진 robots 준수 또는 사전 서면 허가 예외. 미문서화 API 및 스크래핑 금지. API 정책은 콘텐츠 권리자의 재사용 허락을 대체하지 않음.",
+      "api": {
+        "status": "documented",
+        "name": "YouTube Data API v3",
+        "documentation_url": "https://developers.google.com/youtube/v3",
+        "checked_at": "2026-11-29",
+        "notes": "공식 API 문서 및 API 이용약관/개발자 정책 확인. 자격증명·할당량·정책 준수가 필요하며, 미문서화 API·스크래핑·시청각 콘텐츠 다운로드/캐시/저장은 허용 근거가 아님. 콘텐츠 권리자의 별도 허락 필요."
+      }
     },
     {
       "source_id": "youtube-intro",
@@ -437,9 +514,9 @@
         "checked_at": "2026-11-29"
       },
       "terms": {
-        "status": "unknown",
-        "url": null,
-        "checked_at": null
+        "status": "reviewed",
+        "url": "https://www.youtube.com/t/terms",
+        "checked_at": "2026-11-29"
       },
       "rights": {
         "status": "unknown",
@@ -451,7 +528,14 @@
         "redistribution": "unknown"
       },
       "automation_gate": "blocked_pending_policy_review",
-      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인. YouTube 공통 robots.txt는 2026-11-29 확인: /api/, /feeds/videos.xml, /file_download, /get_video*, /youtubei/ 등 일부 경로 Disallow. 해당 채널의 개별 페이지/영상 경로가 허용된다고 단정하지 않음."
+      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인. YouTube 공통 robots.txt는 2026-11-29 확인: /api/, /feeds/videos.xml, /file_download, /get_video*, /youtubei/ 등 일부 경로 Disallow. 해당 채널의 개별 페이지/영상 경로가 허용된다고 단정하지 않음. YouTube 이용약관 및 공식 API 정책 검토(2026-11-29): 일반 자동화 접근 제한, 공개 검색엔진 robots 준수 또는 사전 서면 허가 예외. 미문서화 API 및 스크래핑 금지. API 정책은 콘텐츠 권리자의 재사용 허락을 대체하지 않음.",
+      "api": {
+        "status": "documented",
+        "name": "YouTube Data API v3",
+        "documentation_url": "https://developers.google.com/youtube/v3",
+        "checked_at": "2026-11-29",
+        "notes": "공식 API 문서 및 API 이용약관/개발자 정책 확인. 자격증명·할당량·정책 준수가 필요하며, 미문서화 API·스크래핑·시청각 콘텐츠 다운로드/캐시/저장은 허용 근거가 아님. 콘텐츠 권리자의 별도 허락 필요."
+      }
     },
     {
       "source_id": "youtube-ahnsahnghong",
@@ -474,9 +558,9 @@
         "checked_at": "2026-11-29"
       },
       "terms": {
-        "status": "unknown",
-        "url": null,
-        "checked_at": null
+        "status": "reviewed",
+        "url": "https://www.youtube.com/t/terms",
+        "checked_at": "2026-11-29"
       },
       "rights": {
         "status": "unknown",
@@ -488,7 +572,14 @@
         "redistribution": "unknown"
       },
       "automation_gate": "blocked_pending_policy_review",
-      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인. YouTube 공통 robots.txt는 2026-11-29 확인: /api/, /feeds/videos.xml, /file_download, /get_video*, /youtubei/ 등 일부 경로 Disallow. 해당 채널의 개별 페이지/영상 경로가 허용된다고 단정하지 않음."
+      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인. YouTube 공통 robots.txt는 2026-11-29 확인: /api/, /feeds/videos.xml, /file_download, /get_video*, /youtubei/ 등 일부 경로 Disallow. 해당 채널의 개별 페이지/영상 경로가 허용된다고 단정하지 않음. YouTube 이용약관 및 공식 API 정책 검토(2026-11-29): 일반 자동화 접근 제한, 공개 검색엔진 robots 준수 또는 사전 서면 허가 예외. 미문서화 API 및 스크래핑 금지. API 정책은 콘텐츠 권리자의 재사용 허락을 대체하지 않음.",
+      "api": {
+        "status": "documented",
+        "name": "YouTube Data API v3",
+        "documentation_url": "https://developers.google.com/youtube/v3",
+        "checked_at": "2026-11-29",
+        "notes": "공식 API 문서 및 API 이용약관/개발자 정책 확인. 자격증명·할당량·정책 준수가 필요하며, 미문서화 API·스크래핑·시청각 콘텐츠 다운로드/캐시/저장은 허용 근거가 아님. 콘텐츠 권리자의 별도 허락 필요."
+      }
     },
     {
       "source_id": "youtube-student",
@@ -511,9 +602,9 @@
         "checked_at": "2026-11-29"
       },
       "terms": {
-        "status": "unknown",
-        "url": null,
-        "checked_at": null
+        "status": "reviewed",
+        "url": "https://www.youtube.com/t/terms",
+        "checked_at": "2026-11-29"
       },
       "rights": {
         "status": "unknown",
@@ -525,7 +616,14 @@
         "redistribution": "unknown"
       },
       "automation_gate": "blocked_pending_policy_review",
-      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인. YouTube 공통 robots.txt는 2026-11-29 확인: /api/, /feeds/videos.xml, /file_download, /get_video*, /youtubei/ 등 일부 경로 Disallow. 해당 채널의 개별 페이지/영상 경로가 허용된다고 단정하지 않음."
+      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인. YouTube 공통 robots.txt는 2026-11-29 확인: /api/, /feeds/videos.xml, /file_download, /get_video*, /youtubei/ 등 일부 경로 Disallow. 해당 채널의 개별 페이지/영상 경로가 허용된다고 단정하지 않음. YouTube 이용약관 및 공식 API 정책 검토(2026-11-29): 일반 자동화 접근 제한, 공개 검색엔진 robots 준수 또는 사전 서면 허가 예외. 미문서화 API 및 스크래핑 금지. API 정책은 콘텐츠 권리자의 재사용 허락을 대체하지 않음.",
+      "api": {
+        "status": "documented",
+        "name": "YouTube Data API v3",
+        "documentation_url": "https://developers.google.com/youtube/v3",
+        "checked_at": "2026-11-29",
+        "notes": "공식 API 문서 및 API 이용약관/개발자 정책 확인. 자격증명·할당량·정책 준수가 필요하며, 미문서화 API·스크래핑·시청각 콘텐츠 다운로드/캐시/저장은 허용 근거가 아님. 콘텐츠 권리자의 별도 허락 필요."
+      }
     },
     {
       "source_id": "youtube-star",
@@ -548,9 +646,9 @@
         "checked_at": "2026-11-29"
       },
       "terms": {
-        "status": "unknown",
-        "url": null,
-        "checked_at": null
+        "status": "reviewed",
+        "url": "https://www.youtube.com/t/terms",
+        "checked_at": "2026-11-29"
       },
       "rights": {
         "status": "unknown",
@@ -562,7 +660,14 @@
         "redistribution": "unknown"
       },
       "automation_gate": "blocked_pending_policy_review",
-      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인. YouTube 공통 robots.txt는 2026-11-29 확인: /api/, /feeds/videos.xml, /file_download, /get_video*, /youtubei/ 등 일부 경로 Disallow. 해당 채널의 개별 페이지/영상 경로가 허용된다고 단정하지 않음."
+      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인. YouTube 공통 robots.txt는 2026-11-29 확인: /api/, /feeds/videos.xml, /file_download, /get_video*, /youtubei/ 등 일부 경로 Disallow. 해당 채널의 개별 페이지/영상 경로가 허용된다고 단정하지 않음. YouTube 이용약관 및 공식 API 정책 검토(2026-11-29): 일반 자동화 접근 제한, 공개 검색엔진 robots 준수 또는 사전 서면 허가 예외. 미문서화 API 및 스크래핑 금지. API 정책은 콘텐츠 권리자의 재사용 허락을 대체하지 않음.",
+      "api": {
+        "status": "documented",
+        "name": "YouTube Data API v3",
+        "documentation_url": "https://developers.google.com/youtube/v3",
+        "checked_at": "2026-11-29",
+        "notes": "공식 API 문서 및 API 이용약관/개발자 정책 확인. 자격증명·할당량·정책 준수가 필요하며, 미문서화 API·스크래핑·시청각 콘텐츠 다운로드/캐시/저장은 허용 근거가 아님. 콘텐츠 권리자의 별도 허락 필요."
+      }
     },
     {
       "source_id": "youtube-newsong",
@@ -585,9 +690,9 @@
         "checked_at": "2026-11-29"
       },
       "terms": {
-        "status": "unknown",
-        "url": null,
-        "checked_at": null
+        "status": "reviewed",
+        "url": "https://www.youtube.com/t/terms",
+        "checked_at": "2026-11-29"
       },
       "rights": {
         "status": "unknown",
@@ -599,7 +704,14 @@
         "redistribution": "unknown"
       },
       "automation_gate": "blocked_pending_policy_review",
-      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인. YouTube 공통 robots.txt는 2026-11-29 확인: /api/, /feeds/videos.xml, /file_download, /get_video*, /youtubei/ 등 일부 경로 Disallow. 해당 채널의 개별 페이지/영상 경로가 허용된다고 단정하지 않음."
+      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인. YouTube 공통 robots.txt는 2026-11-29 확인: /api/, /feeds/videos.xml, /file_download, /get_video*, /youtubei/ 등 일부 경로 Disallow. 해당 채널의 개별 페이지/영상 경로가 허용된다고 단정하지 않음. YouTube 이용약관 및 공식 API 정책 검토(2026-11-29): 일반 자동화 접근 제한, 공개 검색엔진 robots 준수 또는 사전 서면 허가 예외. 미문서화 API 및 스크래핑 금지. API 정책은 콘텐츠 권리자의 재사용 허락을 대체하지 않음.",
+      "api": {
+        "status": "documented",
+        "name": "YouTube Data API v3",
+        "documentation_url": "https://developers.google.com/youtube/v3",
+        "checked_at": "2026-11-29",
+        "notes": "공식 API 문서 및 API 이용약관/개발자 정책 확인. 자격증명·할당량·정책 준수가 필요하며, 미문서화 API·스크래핑·시청각 콘텐츠 다운로드/캐시/저장은 허용 근거가 아님. 콘텐츠 권리자의 별도 허락 필요."
+      }
     },
     {
       "source_id": "youtube-newsong-streaming",
@@ -622,9 +734,9 @@
         "checked_at": "2026-11-29"
       },
       "terms": {
-        "status": "unknown",
-        "url": null,
-        "checked_at": null
+        "status": "reviewed",
+        "url": "https://www.youtube.com/t/terms",
+        "checked_at": "2026-11-29"
       },
       "rights": {
         "status": "unknown",
@@ -636,7 +748,14 @@
         "redistribution": "unknown"
       },
       "automation_gate": "blocked_pending_policy_review",
-      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인. YouTube 공통 robots.txt는 2026-11-29 확인: /api/, /feeds/videos.xml, /file_download, /get_video*, /youtubei/ 등 일부 경로 Disallow. 해당 채널의 개별 페이지/영상 경로가 허용된다고 단정하지 않음."
+      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인. YouTube 공통 robots.txt는 2026-11-29 확인: /api/, /feeds/videos.xml, /file_download, /get_video*, /youtubei/ 등 일부 경로 Disallow. 해당 채널의 개별 페이지/영상 경로가 허용된다고 단정하지 않음. YouTube 이용약관 및 공식 API 정책 검토(2026-11-29): 일반 자동화 접근 제한, 공개 검색엔진 robots 준수 또는 사전 서면 허가 예외. 미문서화 API 및 스크래핑 금지. API 정책은 콘텐츠 권리자의 재사용 허락을 대체하지 않음.",
+      "api": {
+        "status": "documented",
+        "name": "YouTube Data API v3",
+        "documentation_url": "https://developers.google.com/youtube/v3",
+        "checked_at": "2026-11-29",
+        "notes": "공식 API 문서 및 API 이용약관/개발자 정책 확인. 자격증명·할당량·정책 준수가 필요하며, 미문서화 API·스크래핑·시청각 콘텐츠 다운로드/캐시/저장은 허용 근거가 아님. 콘텐츠 권리자의 별도 허락 필요."
+      }
     },
     {
       "source_id": "youtube-jerusalem-mother",
@@ -659,9 +778,9 @@
         "checked_at": "2026-11-29"
       },
       "terms": {
-        "status": "unknown",
-        "url": null,
-        "checked_at": null
+        "status": "reviewed",
+        "url": "https://www.youtube.com/t/terms",
+        "checked_at": "2026-11-29"
       },
       "rights": {
         "status": "unknown",
@@ -673,7 +792,14 @@
         "redistribution": "unknown"
       },
       "automation_gate": "blocked_pending_policy_review",
-      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인. YouTube 공통 robots.txt는 2026-11-29 확인: /api/, /feeds/videos.xml, /file_download, /get_video*, /youtubei/ 등 일부 경로 Disallow. 해당 채널의 개별 페이지/영상 경로가 허용된다고 단정하지 않음."
+      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인. YouTube 공통 robots.txt는 2026-11-29 확인: /api/, /feeds/videos.xml, /file_download, /get_video*, /youtubei/ 등 일부 경로 Disallow. 해당 채널의 개별 페이지/영상 경로가 허용된다고 단정하지 않음. YouTube 이용약관 및 공식 API 정책 검토(2026-11-29): 일반 자동화 접근 제한, 공개 검색엔진 robots 준수 또는 사전 서면 허가 예외. 미문서화 API 및 스크래핑 금지. API 정책은 콘텐츠 권리자의 재사용 허락을 대체하지 않음.",
+      "api": {
+        "status": "documented",
+        "name": "YouTube Data API v3",
+        "documentation_url": "https://developers.google.com/youtube/v3",
+        "checked_at": "2026-11-29",
+        "notes": "공식 API 문서 및 API 이용약관/개발자 정책 확인. 자격증명·할당량·정책 준수가 필요하며, 미문서화 API·스크래핑·시청각 콘텐츠 다운로드/캐시/저장은 허용 근거가 아님. 콘텐츠 권리자의 별도 허락 필요."
+      }
     },
     {
       "source_id": "youtube-exhibition",
@@ -696,9 +822,9 @@
         "checked_at": "2026-11-29"
       },
       "terms": {
-        "status": "unknown",
-        "url": null,
-        "checked_at": null
+        "status": "reviewed",
+        "url": "https://www.youtube.com/t/terms",
+        "checked_at": "2026-11-29"
       },
       "rights": {
         "status": "unknown",
@@ -710,7 +836,14 @@
         "redistribution": "unknown"
       },
       "automation_gate": "blocked_pending_policy_review",
-      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인. YouTube 공통 robots.txt는 2026-11-29 확인: /api/, /feeds/videos.xml, /file_download, /get_video*, /youtubei/ 등 일부 경로 Disallow. 해당 채널의 개별 페이지/영상 경로가 허용된다고 단정하지 않음."
+      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인. YouTube 공통 robots.txt는 2026-11-29 확인: /api/, /feeds/videos.xml, /file_download, /get_video*, /youtubei/ 등 일부 경로 Disallow. 해당 채널의 개별 페이지/영상 경로가 허용된다고 단정하지 않음. YouTube 이용약관 및 공식 API 정책 검토(2026-11-29): 일반 자동화 접근 제한, 공개 검색엔진 robots 준수 또는 사전 서면 허가 예외. 미문서화 API 및 스크래핑 금지. API 정책은 콘텐츠 권리자의 재사용 허락을 대체하지 않음.",
+      "api": {
+        "status": "documented",
+        "name": "YouTube Data API v3",
+        "documentation_url": "https://developers.google.com/youtube/v3",
+        "checked_at": "2026-11-29",
+        "notes": "공식 API 문서 및 API 이용약관/개발자 정책 확인. 자격증명·할당량·정책 준수가 필요하며, 미문서화 API·스크래핑·시청각 콘텐츠 다운로드/캐시/저장은 허용 근거가 아님. 콘텐츠 권리자의 별도 허락 필요."
+      }
     },
     {
       "source_id": "youtube-media",
@@ -733,9 +866,9 @@
         "checked_at": "2026-11-29"
       },
       "terms": {
-        "status": "unknown",
-        "url": null,
-        "checked_at": null
+        "status": "reviewed",
+        "url": "https://www.youtube.com/t/terms",
+        "checked_at": "2026-11-29"
       },
       "rights": {
         "status": "unknown",
@@ -747,7 +880,14 @@
         "redistribution": "unknown"
       },
       "automation_gate": "blocked_pending_policy_review",
-      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인. YouTube 공통 robots.txt는 2026-11-29 확인: /api/, /feeds/videos.xml, /file_download, /get_video*, /youtubei/ 등 일부 경로 Disallow. 해당 채널의 개별 페이지/영상 경로가 허용된다고 단정하지 않음."
+      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인. YouTube 공통 robots.txt는 2026-11-29 확인: /api/, /feeds/videos.xml, /file_download, /get_video*, /youtubei/ 등 일부 경로 Disallow. 해당 채널의 개별 페이지/영상 경로가 허용된다고 단정하지 않음. YouTube 이용약관 및 공식 API 정책 검토(2026-11-29): 일반 자동화 접근 제한, 공개 검색엔진 robots 준수 또는 사전 서면 허가 예외. 미문서화 API 및 스크래핑 금지. API 정책은 콘텐츠 권리자의 재사용 허락을 대체하지 않음.",
+      "api": {
+        "status": "documented",
+        "name": "YouTube Data API v3",
+        "documentation_url": "https://developers.google.com/youtube/v3",
+        "checked_at": "2026-11-29",
+        "notes": "공식 API 문서 및 API 이용약관/개발자 정책 확인. 자격증명·할당량·정책 준수가 필요하며, 미문서화 API·스크래핑·시청각 콘텐츠 다운로드/캐시/저장은 허용 근거가 아님. 콘텐츠 권리자의 별도 허락 필요."
+      }
     },
     {
       "source_id": "youtube-wmscog",
@@ -770,9 +910,9 @@
         "checked_at": "2026-11-29"
       },
       "terms": {
-        "status": "unknown",
-        "url": null,
-        "checked_at": null
+        "status": "reviewed",
+        "url": "https://www.youtube.com/t/terms",
+        "checked_at": "2026-11-29"
       },
       "rights": {
         "status": "unknown",
@@ -784,7 +924,14 @@
         "redistribution": "unknown"
       },
       "automation_gate": "blocked_pending_policy_review",
-      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인. YouTube 공통 robots.txt는 2026-11-29 확인: /api/, /feeds/videos.xml, /file_download, /get_video*, /youtubei/ 등 일부 경로 Disallow. 해당 채널의 개별 페이지/영상 경로가 허용된다고 단정하지 않음."
+      "notes": "WATV 전체 서비스 페이지의 'YouTube 공식 채널' 링크에서 채널 URL 핸들을 확인함. 일부 채널 페이지는 웹 열람이 크기 제한/요청 제한으로 실패했으나 링크 목적지 URL은 확인됨. 핸들은 불변 channel ID와 다르며 channel ID 및 콘텐츠 범위는 후속 검증 필요. 자동 수집 권한 미확인. YouTube 공통 robots.txt는 2026-11-29 확인: /api/, /feeds/videos.xml, /file_download, /get_video*, /youtubei/ 등 일부 경로 Disallow. 해당 채널의 개별 페이지/영상 경로가 허용된다고 단정하지 않음. YouTube 이용약관 및 공식 API 정책 검토(2026-11-29): 일반 자동화 접근 제한, 공개 검색엔진 robots 준수 또는 사전 서면 허가 예외. 미문서화 API 및 스크래핑 금지. API 정책은 콘텐츠 권리자의 재사용 허락을 대체하지 않음.",
+      "api": {
+        "status": "documented",
+        "name": "YouTube Data API v3",
+        "documentation_url": "https://developers.google.com/youtube/v3",
+        "checked_at": "2026-11-29",
+        "notes": "공식 API 문서 및 API 이용약관/개발자 정책 확인. 자격증명·할당량·정책 준수가 필요하며, 미문서화 API·스크래핑·시청각 콘텐츠 다운로드/캐시/저장은 허용 근거가 아님. 콘텐츠 권리자의 별도 허락 필요."
+      }
     }
   ]
 }
