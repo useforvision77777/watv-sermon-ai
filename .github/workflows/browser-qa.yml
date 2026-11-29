@@ -1,0 +1,40 @@
+name: Mobile browser and accessibility QA
+
+on:
+  push:
+    paths:
+      - "app/**"
+      - "tests/e2e/**"
+      - "package.json"
+      - "playwright.config.mjs"
+      - ".github/workflows/browser-qa.yml"
+  pull_request:
+    paths:
+      - "app/**"
+      - "tests/e2e/**"
+      - "package.json"
+      - "playwright.config.mjs"
+      - ".github/workflows/browser-qa.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  browser-qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install test dependencies
+        run: npm install --no-package-lock
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Run mobile browser and accessibility tests
+        run: npm run test:e2e
