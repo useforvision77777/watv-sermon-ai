@@ -90,3 +90,13 @@
 - **미확인:** WATV, guide.watv.org, worship.watv.org, watvmedia.org, bible.watv.org의 robots.txt는 현재 웹 확인 경로에서 열리지 않음.
 - **판단:** 도구에서 URL을 열지 못한 것을 robots 파일 부재나 허용/금지로 해석하지 않는다. WATV 계열은 unknown, YouTube는 mixed로 기록.
 - **정책:** robots 규칙은 접근 경로 판단의 일부일 뿐 저작권/약관/저장·색인 권한을 대신하지 않으며, 모든 자동화 게이트는 계속 차단.
+
+
+### 2026-11-29 — 이용약관·robots·API 조건 2차 조사
+- WATV 개인정보 처리방침을 확인했으나 콘텐츠 이용약관/라이선스/자동화 허가 문서가 아니므로 WATV terms와 rights는 unknown 유지.
+- WATV 5개 도메인의 robots.txt 재시도는 접근 불가. 모두 unknown.
+- WATV 공개 API 문서는 확인하지 못했으나 부재를 단정하지 않고 unknown.
+- YouTube 이용약관/API 개발자 정책 확인: 자동화 접근·스크래핑 제한, 미문서화 API 금지, 시청각 콘텐츠 다운로드/백업/캐시/저장은 사전 서면 승인 필요.
+- YouTube Data API v3는 공식 문서화 API이며 자격증명·할당량·정책 준수 필요. API 사용은 저작권자의 콘텐츠 재사용 허락을 대체하지 않음.
+- 레지스트리/스키마에 출처별 API 상태 추가. 모든 권리 unknown, 자동화 차단 유지. 별도 접근 정책 문서 추가.
+- 다음: WATV 운영자에 서면 허락 범위 문의, YouTube API 데이터 보존/삭제 정책을 세부 검토.
