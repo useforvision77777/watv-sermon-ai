@@ -83,3 +83,10 @@
 - **결과:** 14개 채널 핸들을 registry.json에 후보 출처로 추가. '꿈나무 놀이터'와 '학생 TV'는 같은 링크를 가리켜 한 레코드로 통합.
 - **검증 한계:** 일부 YouTube 페이지 본문은 웹 요청 크기/요청 제한으로 열지 못함. WATV 페이지에 표시된 링크의 목적지 URL만 확인했으며 불변 channel ID, 채널 내 설교 콘텐츠 범위는 미확인.
 - **정책:** 공식 링크 확인은 소속 증거이지 콘텐츠 재사용 허가가 아님. 14개 모두 권리 unknown, 자동화 차단 상태 유지.
+
+
+### 2026-11-29 — robots.txt 정책 확인 시도
+- **확인:** YouTube 공통 robots.txt는 열람되어 일부 API/피드/미디어 관련 경로의 Disallow 지시를 확인.
+- **미확인:** WATV, guide.watv.org, worship.watv.org, watvmedia.org, bible.watv.org의 robots.txt는 현재 웹 확인 경로에서 열리지 않음.
+- **판단:** 도구에서 URL을 열지 못한 것을 robots 파일 부재나 허용/금지로 해석하지 않는다. WATV 계열은 unknown, YouTube는 mixed로 기록.
+- **정책:** robots 규칙은 접근 경로 판단의 일부일 뿐 저작권/약관/저장·색인 권한을 대신하지 않으며, 모든 자동화 게이트는 계속 차단.
