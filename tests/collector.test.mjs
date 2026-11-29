@@ -81,7 +81,8 @@ test("extracts only allowlisted JSON-LD metadata and ignores external URLs", () 
   const parsed = parseJsonLdObservations(html, source);
   assert.equal(parsed.records.length, 1);
   assert.equal(parsed.records[0].title, "설교 A");
-  assert.equal(parsed.records[0].preacher, "설교자");\n  assert.equal(parsed.records[0].verification_status, "needs_review");
+  assert.equal(parsed.records[0].preacher, "설교자");
+  assert.equal(parsed.records[0].verification_status, "needs_review");
 });
 
 test("rejects impossible publication dates before writing output", () => {
