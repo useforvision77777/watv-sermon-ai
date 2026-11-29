@@ -84,7 +84,8 @@
         "terms",
         "rights",
         "automation_gate",
-        "notes"
+        "notes",
+        "api"
       ],
       "properties": {
         "source_id": {
@@ -235,6 +236,49 @@
         },
         "notes": {
           "type": "string"
+        },
+        "api": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "name",
+            "documentation_url",
+            "checked_at",
+            "notes"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "unknown",
+                "documented",
+                "not_found_in_review"
+              ]
+            },
+            "name": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "documentation_url": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "format": "uri"
+            },
+            "checked_at": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "format": "date"
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
         }
       }
     }
