@@ -13,7 +13,7 @@ const schema = {
   $schema: "https://json-schema.org/draft/2020-12/schema",
   required: [
     "sermon_id", "title", "canonical_url", "source_id",
-    "source_verified_at", "recorded_at", "updated_at", "acquisition_method", "rights"
+    "source_verified_at", "source_url", "collected_at", "verification_status", "recorded_at", "updated_at", "acquisition_method", "rights"
   ]
 };
 const validRecord = () => ({
@@ -23,7 +23,7 @@ const validRecord = () => ({
   published_at: "2026-11-24",
   duration_seconds: 120,
   source_id: "watv-home-ko",
-  source_verified_at: "2026-11-29",
+  source_verified_at: "2026-11-29",\n  source_url: "https://watv.org/ko/category/bible-word-ko/sermon-ko/",\n  collected_at: "2026-11-29T09:22:00+09:00",\n  verification_status: "verified",
   recorded_at: "2026-11-29T09:22:00+09:00",
   updated_at: "2026-11-29T09:22:00+09:00",
   acquisition_method: "manual_review",
