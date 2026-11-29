@@ -24,7 +24,7 @@ test("search, clear control, result count, and focus restoration work", async ({
 
   await search.fill("존재하지 않는 설교");
   await expect(page.getByText("검색 결과가 없습니다. 다른 제목으로 검색해 보세요.")).toBeVisible();
-  await expect(page.locator("#result-count")).toHaveText("0 / 1건");
+  await expect(page.locator("#result-count")).toHaveText("0 / 2건");
 
   const clear = page.getByRole("button", { name: "지우기" });
   await expect(clear).toBeVisible();
@@ -46,7 +46,7 @@ test("skip link is first keyboard stop and moves to main content", async ({ page
 
 test("official source link uses HTTPS and safe new-tab attributes", async ({ page }) => {
   await page.goto("/");
-  const sourceLink = page.getByRole("link", { name: "WATV 원문 페이지 열기" });
+  const sourceLink = page.getByRole("link", { name: "WATV 원문 페이지 열기" }).first();
   await expect(sourceLink).toBeVisible();
   const href = await sourceLink.getAttribute("href");
   const url = new URL(href);
@@ -71,7 +71,7 @@ test("page has no axe WCAG 2.1 A/AA or best-practice violations", async ({ page 
 test("reduced-motion preference disables decorative card animation", async ({ page }) => {
   await page.emulateMedia({ reducedMotion: "reduce" });
   await page.goto("/");
-  const animationName = await page.locator(".sermon-card").evaluate(element => getComputedStyle(element).animationName);
+  const animationName = await page.locator(".sermon-card").first().evaluate(element => getComputedStyle(element).animationName);
   expect(animationName).toBe("none");
 });
 
