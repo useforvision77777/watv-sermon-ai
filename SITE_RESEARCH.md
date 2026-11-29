@@ -172,3 +172,11 @@ WATV 전체 서비스 페이지의 'YouTube 공식 채널' 항목을 열어 14�
 - 하나님의교회 세계복음선교협회: https://www.youtube.com/@WMSCOG
 
 일부 YouTube 페이지는 크기 제한 또는 요청 제한으로 본문을 열지 못했으나 WATV 페이지에 표시된 링크의 목적지 URL은 확인했다. 따라서 공식 연결 증거는 WATV 링크 자체로 보존하고, immutable channel ID 및 채널 내 설교 콘텐츠 분류는 미확인으로 남겼다. 자동 수집은 여전히 차단 상태다.
+
+
+## 6. robots.txt 확인 시도 (2026-11-29)
+
+- 확인 시도: `https://watv.org/robots.txt`, `https://guide.watv.org/robots.txt`, `https://worship.watv.org/robots.txt`, `https://watvmedia.org/robots.txt`, `https://bible.watv.org/robots.txt`.
+- 결과: 사용한 웹 확인 경로에서 해당 5개 URL을 열 수 없었다. 이는 파일이 없거나 크롤링을 허용/금지한다는 증거가 아니다. 각 출처 상태는 unknown으로 유지한다.
+- YouTube 공통 robots.txt는 열람 가능했다. `/api/`, `/feeds/videos.xml`, `/file_download`, `/get_video`, `/get_video_info`, `/youtubei/` 등을 Disallow로 명시한다. 특정 채널/영상 페이지의 허용 여부는 별도 경로와 약관 검토 없이 단정하지 않는다.
+- 결론: robots.txt 검토는 일부 진행됐으나 완료되지 않았다. 모든 자동화 게이트는 차단 상태를 유지한다.
