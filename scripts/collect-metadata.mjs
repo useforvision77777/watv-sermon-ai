@@ -49,7 +49,7 @@ function makeId(title, canonicalUrl) {
   const slug = title.toLocaleLowerCase("ko-KR").normalize("NFKD")
     .replace(/[^a-z0-9가-힣]+/g, "-").replace(/^-|-$/g, "").slice(0, 48) || "sermon";
   const hash = createHash("sha256").update(canonicalUrl).digest("hex").slice(0, 10);
-  return `watv-${slug}-${hash}`.replace(/[^a-z0-9-]/g, "-");
+  return `watv-${slug}-${hash}`.replace(/[^a-z0-9-]/g, "-").replace(/-+/g, "-").replace(/^-|-$/g, "") || `watv-sermon-${hash}`;
 }
 
 export function importObservations({ observations, dataset, registry, now = new Date() }) {
@@ -122,7 +122,7 @@ function flattenJsonLd(value, output = []) {
 
 export function parseJsonLdObservations(html, source) {
   const sourceUrl = source.canonical_url;
-  const matches = [...html.matchAll(/<script\\b[^>]*type=["']application\\/ld\\+json["'][^>]*>([\\s\\S]*?)<\\/script>/gi)];
+  const matches = [...html.matchAll(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)];
   const objects = [];
   for (const match of matches) {
     try { flattenJsonLd(JSON.parse(match[1]), objects); } catch { /* Ignore malformed structured-data blocks. */ }
@@ -139,7 +139,7 @@ export function parseJsonLdObservations(html, source) {
     try { canonical = new URL(rawUrl, sourceUrl); } catch { continue; }
     if (canonical.protocol !== "https:" || canonical.hostname !== sourceHost(source) || seen.has(canonical.href)) continue;
     seen.add(canonical.href);
-    const date = typeof item.datePublished === "string" && /^\\d{4}-\\d{2}-\\d{2}/.test(item.datePublished)
+    const date = typeof item.datePublished === "string" && /^\d{4}-\d{2}-\d{2}/.test(item.datePublished)
       ? item.datePublished.slice(0, 10) : null;
     const author = typeof item.author === "string" ? item.author : item.author?.name ?? null;
     records.push({
@@ -191,7 +191,7 @@ async function main() {
 
   const result = importObservations({ observations, dataset, registry });
   const outputPath = outputIndex === -1 ? "app/data/sermons.json" : args[outputIndex + 1];
-  writeFileSync(outputPath, `${JSON.stringify(result.dataset, null, 2)}\\n`);
+  writeFileSync(outputPath, `${JSON.stringify(result.dataset, null, 2)}\n`);
   console.log(JSON.stringify(result.summary));
   if (result.review.length) console.log(`Excluded ${result.review.length} item(s) requiring review.`);
 }
