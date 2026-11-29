@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/useforvision77777/watv-sermon-ai/blob/main/docs/data/sermon-metadata.schema.json",
+  "title": "WATV Sermon AI minimal sermon metadata",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["sermon_id", "title", "canonical_url", "source_id", "source_verified_at", "recorded_at", "updated_at", "acquisition_method", "rights"],
+  "properties": {
+    "sermon_id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "title": { "type": "string", "minLength": 1, "maxLength": 300 },
+    "canonical_url": { "type": "string", "format": "uri" },
+    "published_at": { "type": ["string", "null"], "format": "date" },
+    "duration_seconds": { "type": ["integer", "null"], "minimum": 0 },
+    "source_id": { "type": "string", "minLength": 1 },
+    "source_verified_at": { "type": "string", "format": "date" },
+    "recorded_at": { "type": "string", "format": "date-time" },
+    "updated_at": { "type": "string", "format": "date-time" },
+    "acquisition_method": { "enum": ["manual_review", "approved_api"] },
+    "rights": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["metadata_storage", "full_text_storage", "full_text_indexing", "quotation", "transcription", "media_copy", "redistribution"],
+      "properties": {
+        "metadata_storage": { "enum": ["unknown", "allowed", "not_allowed", "conditional"] },
+        "full_text_storage": { "enum": ["unknown", "allowed", "not_allowed", "conditional"] },
+        "full_text_indexing": { "enum": ["unknown", "allowed", "not_allowed", "conditional"] },
+        "quotation": { "enum": ["unknown", "allowed", "not_allowed", "conditional"] },
+        "transcription": { "enum": ["unknown", "allowed", "not_allowed", "conditional"] },
+        "media_copy": { "enum": ["unknown", "allowed", "not_allowed", "conditional"] },
+        "redistribution": { "enum": ["unknown", "allowed", "not_allowed", "conditional"] }
+      }
+    }
+  }
+}
