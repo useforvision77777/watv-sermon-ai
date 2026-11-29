@@ -7,6 +7,7 @@ on:
       - "docs/data/**"
       - "docs/sources/registry.json"
       - "scripts/**"
+      - "tests/**"
       - ".github/workflows/validate-metadata.yml"
   pull_request:
     paths:
@@ -14,6 +15,7 @@ on:
       - "docs/data/**"
       - "docs/sources/registry.json"
       - "scripts/**"
+      - "tests/**"
       - ".github/workflows/validate-metadata.yml"
 
 permissions:
@@ -31,5 +33,7 @@ jobs:
           node-version: 22
       - name: Check JavaScript syntax
         run: node --check app/app.js
-      - name: Validate metadata and official source references
+      - name: Run metadata validation tests
+        run: node --test tests/metadata.test.mjs
+      - name: Validate production metadata and official source references
         run: node scripts/validate-metadata.mjs
