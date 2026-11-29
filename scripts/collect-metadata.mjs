@@ -74,7 +74,7 @@ export function importObservations({ observations, dataset, registry, now = new 
   const review = [];
 
   for (const item of observations.records) {
-    const urls = validateObservedItem(item, source, sourceUrl);
+    const urls = validateObservedItem(item, source, item.source_url ?? sourceUrl);
     if (item.verification_status !== "verified") {
       review.push({ title: item.title, reason: "needs_review" });
       continue;
