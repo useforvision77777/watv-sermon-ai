@@ -1,0 +1,35 @@
+name: Validate metadata MVP
+
+on:
+  push:
+    paths:
+      - "app/**"
+      - "docs/data/**"
+      - "docs/sources/registry.json"
+      - "scripts/**"
+      - ".github/workflows/validate-metadata.yml"
+  pull_request:
+    paths:
+      - "app/**"
+      - "docs/data/**"
+      - "docs/sources/registry.json"
+      - "scripts/**"
+      - ".github/workflows/validate-metadata.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check JavaScript syntax
+        run: node --check app/app.js
+      - name: Validate metadata and official source references
+        run: node scripts/validate-metadata.mjs
