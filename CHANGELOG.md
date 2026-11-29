@@ -26,4 +26,8 @@
 - WATV 개인정보 처리방침과 YouTube 이용약관/API 개발자 정책을 구분 조사하고 출처별 API 상태를 레지스트리·스키마에 추가. WATV robots/API/약관은 unknown, YouTube 공식 API는 documented로 기록하되 스크래핑/미디어 저장 제한을 명시. 권리 unknown 및 자동화 차단 유지.
 
 - 메타데이터 중심 모바일 MVP를 설계·구현: 바닐라 HTML/CSS/JS, 제목 검색, 원문 링크, 최소 메타데이터 JSON 및 별도 JSON Schema 추가. 자동 크롤링·전문 저장/색인·전사·미디어 복제·AI 답변은 범위에서 제외. GitHub Pages는 배포 후보로만 기록하고 실제 공개 배포는 수행하지 않음.
-\n- 모바일 MVP 사용성 개선: 본문 바로가기, 키보드 포커스, 검색 지우기, 상태 알림, 정의 목록, 빈 결과/오류 상태, 작은 화면 레이아웃 추가. 수동 메타데이터 등록·검수 runbook과 Node.js 내장 회귀 테스트를 추가하고 GitHub Actions에 테스트 단계를 연결. GitHub Pages는 비활성 상태로 유지.\n- GitHub Actions 실행 #7에서 JavaScript 구문 검사, 메타데이터 회귀 테스트 9개, 실제 데이터/공식 출처 검증 모두 성공. 첫 테스트 실행에서 발견된 테스트 fixture 오류를 수정한 뒤 재실행해 성공 확인.\n
+
+- 모바일 MVP 사용성 개선: 본문 바로가기, 키보드 포커스, 검색 지우기, 상태 알림, 정의 목록, 빈 결과/오류 상태, 작은 화면 레이아웃 추가. 수동 메타데이터 등록·검수 runbook과 Node.js 내장 회귀 테스트를 추가하고 GitHub Actions에 테스트 단계를 연결. GitHub Pages는 비활성 상태로 유지.
+- GitHub Actions 실행 #7에서 JavaScript 구문 검사, 메타데이터 회귀 테스트 9개, 실제 데이터/공식 출처 검증 모두 성공. 첫 테스트 실행에서 발견된 테스트 fixture 오류를 수정한 뒤 재실행해 성공 확인.
+- Playwright와 axe-core를 이용한 Chromium 브라우저 QA 추가: 320/360/390/768px 반응형 레이아웃, 검색/초기화, 키보드 스킵 링크, 공식 링크 보안 속성, WCAG 2.1 A/AA 자동 검사, reduced-motion, 데이터 로드 오류 상태 테스트.
+- 모바일 QA runbook 추가. CI 브라우저 테스트는 실제 Android/iOS 기기 및 TalkBack/VoiceOver 테스트를 대체하지 않는다는 한계를 명시.
