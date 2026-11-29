@@ -34,6 +34,6 @@ jobs:
       - name: Check JavaScript syntax
         run: node --check app/app.js
       - name: Run metadata validation tests
-        run: node --test tests/metadata.test.mjs
+        run: npm run test:metadata
       - name: Validate production metadata and official source references
         run: node scripts/validate-metadata.mjs
