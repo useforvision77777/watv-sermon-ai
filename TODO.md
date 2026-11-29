@@ -71,7 +71,7 @@
 - [x] 모바일 UI의 키보드 포커스·스킵 링크·검색 지우기·상태 알림·작은 화면 레이아웃 개선
 - [x] Playwright 브라우저 QA 및 axe 접근성 자동화 테스트 작성
 - [x] GitHub Actions에 Chromium 기반 모바일 브라우저 QA 워크플로 추가
-- [ ] 브라우저 QA 워크플로 최초 실행 결과 확인
+- [x] GitHub Actions 브라우저 QA 실행 #6 성공 (Chromium, 7개 테스트 통과)
 - [ ] 실제 Android/iOS 기기 및 TalkBack/VoiceOver 수동 테스트
 - [x] 의존성 없는 메타데이터 검증기 강화 (필수 필드·날짜·중복 ID·HTTPS/등록 출처 호스트·권리 enum·본문/미디어 필드 제외 검사)
 - [x] Node.js 내장 test 기반 회귀 테스트 추가 (정상·중복·미등록 출처·URL·날짜·권리·본문 필드 등)
